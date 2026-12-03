@@ -1,0 +1,46 @@
+{
+  "checked_at_utc": "2026-12-03T10:42:22.796396+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "interpreter": ".venv/Scripts/python.exe",
+  "isolated_venv": true,
+  "packages": {
+    "notebook": "7.6.5",
+    "ipykernel": "7.4.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "missingno": "0.5.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pytest": "9.2.0"
+  },
+  "imbalanced_learn_installed": false,
+  "shap_installed": false,
+  "pip_check": {
+    "exit_code": 0,
+    "output": "No broken requirements found."
+  },
+  "pytest": {
+    "exit_code": 0,
+    "output": "............                                                             [100%]\n12 passed in 2.97s",
+    "stderr": ""
+  },
+  "notebook": {
+    "path": "notebooks/01_collecte_environnement.ipynb",
+    "status": "passed",
+    "code_cells_executed": 4,
+    "fresh_kernel": true,
+    "working_directory": "notebooks"
+  },
+  "jupyter_server": {
+    "status": "passed",
+    "api_status_http": 200,
+    "kernel_available": "humanforyou",
+    "server_stopped": true
+  },
+  "raw_files_unchanged": true,
+  "duration_seconds": 22.39,
+  "status": "passed"
+}

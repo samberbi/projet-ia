@@ -1,0 +1,56 @@
+# Bibliographie évolutive et registre des sources
+
+Ouvert le 3 décembre 2026. Distinguer les documents réellement lus des références à consulter. Les références ci-dessous n'établissent pas à elles seules une revue de littérature ni une vérification de licence.
+
+## Sources consultées
+
+### S001 — Énoncé CESI : IA for HumanForYou
+
+- Support consulté : texte fourni par l'utilisateur dans `C:/Users/samyb/.codex/attachments/03617666-38db-4221-9464-09e43ba9c92a/Pasted text.txt`.
+- Adresse indiquée : https://scenari.cesi.fr/scenari/cas/Diffusion_FISE_INFO_A3_Intelligence_artificielle__machine_learning__26_27_ETU/_4_-_Projet.html
+- Apport : contexte, dictionnaire des données, chronologie, origine générée, livrables et sept exigences éthiques.
+- Impact : définition du problème et des livrables dans le cadrage.
+- Limites : seul le contenu transmis a été consulté ; la page distante et ses ressources liées n'ont pas été vérifiées. Auteur précis, date de publication et licence non établis.
+
+### S002 — Demande détaillée de l'utilisateur
+
+- Support consulté : `C:/Users/samyb/.codex/attachments/ba1c5993-b0da-4ae7-9225-4850aabca2c0/Pasted text.txt`.
+- Apport : progression par étapes, explications pédagogiques, traçabilité permanente et interdiction d'entraîner les modèles à ce stade.
+- Impact : organisation du travail et limites de la phase actuelle.
+- Nature : cahier des charges de travail, pas une source scientifique.
+
+### D001 — Données locales fournies
+
+- Emplacement : `C:/Users/samyb/Downloads/`.
+- Fichiers : `general_data.csv`, `manager_survey_data.csv`, `employee_survey_data.csv`, `in_out_time.zip` contenant `in_time.csv` et `out_time.csv`.
+- Apport : seuls fondements des statistiques préliminaires annoncées.
+- Impact : signalement du déséquilibre de cible, des valeurs manquantes et des profils répétés.
+- Provenance : attribuée au cas Kaggle ci-dessous par l'énoncé ; version exacte, empreintes et licence à vérifier. Aucun droit de redistribution n'est présumé.
+
+## Références identifiées, non encore consultées
+
+| Référence | Lien indiqué par l'énoncé | Utilité prévue | État |
+|---|---|---|---|
+| HR Analytics Case Study, Kaggle | https://www.kaggle.com/vjchoudhary7/hr-analytics-case-study | Provenance, limites, licence et nature du jeu | Non consultée |
+| Assessment List for Trustworthy Artificial Intelligence — ALTAI | https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment | Structuration de l'analyse éthique | Non consultée |
+
+## À documenter lors des étapes techniques
+
+Rechercher des sources primaires pour la validation par groupes, les fuites de données, les pipelines, le déséquilibre de classes, les métriques, les algorithmes effectivement employés, l'interprétation et l'équité. Consulter les documentations officielles correspondant aux versions installées. Ne pas citer une source comme justification d'un résultat avant l'avoir lue.
+
+Chaque nouvelle entrée indiquera : auteur ou organisme, titre, date si disponible, lien et date de consultation, thème, apport concret, choix influencé, limites et droits/licence lorsqu'applicables. Les citations courtes doivent rester attribuées ; privilégier une reformulation personnelle.
+
+## Mise à jour de l'étape 2 — 3 décembre 2026
+
+Les copies autonomes des textes S001 et S002 sont dans `sources/enonce_cesi_transmis.txt` et `sources/demande_initiale_utilisateur.txt`. Les données D001 sont dans `../data/raw/` ; leurs empreintes et leur provenance déclarée se trouvent dans `inventaire_donnees.json`. Les quatre ressources et le sujet CESI ont été testés : une connexion est requise. L'utilisateur a confirmé que les fichiers déjà fournis proviennent des liens CESI. La page du sujet n'a pas été obtenue par un accès authentifié.
+
+La page Kaggle a été ouverte par le lecteur web, mais son contenu exploitable, sa licence et la version du jeu n'ont pas pu être examinés. Elle ne fonde aucun traitement et aucune donnée n'y a été téléchargée. Le statut « non consultée » du registre initial signifie ici « contenu non étudié » ; il ne faut pas revendiquer une vérification de licence.
+
+| ID | Organisme et référence technique | Apport et choix influencé | Limites et droits |
+|---|---|---|---|
+| S003 | Python Software Foundation, [venv — Python 3.12](https://docs.python.org/3.12/library/venv.html), consulté le 03/12/2026 | Isolation et recréation du venv sur un autre PC | Documentation de branche 3.12 ; version locale 3.12.10 ; licence de documentation non vérifiée ici, aucun code tiers reproduit |
+| S004 | Projet IPython, [Installing the IPython kernel](https://ipython.readthedocs.io/en/stable/install/kernel_install.html), consulté le 03/12/2026 | Enregistrement du kernel avec un préfixe d'environnement et un nom distinct | Documentation évolutive ; comportement testé localement ; licence non vérifiée ici |
+| S005 | Projet pandas, [pandas.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html), consulté le 03/12/2026 | Lecture explicite par séparateur, encodage et type des identifiants | Référence pandas 3.1.2 ; ne prouve pas la qualité métier ; licence non vérifiée ici |
+| S006 | Projet Pytest, [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html), consulté le 03/12/2026 | Exécution des contrôles avec `python -m pytest` dans le bon environnement | Documentation évolutive ; résultats consignés localement ; licence non vérifiée ici |
+
+Les explications et le code ont été rédigés pour ce projet ; aucune solution Kaggle n'a été copiée. Les licences et obligations de redistribution des bibliothèques et données devront être vérifiées avant une éventuelle diffusion publique.

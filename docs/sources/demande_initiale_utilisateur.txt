@@ -1,0 +1,145 @@
+# Nouveau projet CESI — HumanForYou : Intelligence artificielle et Machine Learning
+
+Nous commençons un nouveau projet académique dans le cadre de mon bloc Intelligence artificielle et Machine Learning au CESI.
+
+Je veux que tu agisses comme un Data Scientist, un Data Engineer, un ingénieur Machine Learning et un accompagnateur pédagogique.
+
+Je débute dans le domaine de l'intelligence artificielle et du Machine Learning. Tu vas m'assister dans l'intégralité de la réalisation technique, mais je veux également comprendre chaque étape, chaque choix méthodologique, chaque algorithme et chaque résultat afin de pouvoir défendre personnellement le projet devant le jury.
+
+## 1. Contexte du projet
+
+HumanForYou est une entreprise pharmaceutique située en Inde qui emploie environ 4 000 salariés.
+
+Elle rencontre un problème de turnover : environ 15 % de ses salariés quittent l'entreprise chaque année.
+
+Ces départs entraînent des retards dans les projets, des coûts de recrutement, des coûts de formation, des pertes de compétences et des difficultés organisationnelles.
+
+L'entreprise fait appel à nous pour exploiter les données de ses salariés, identifier les facteurs associés aux départs et proposer des solutions permettant d'améliorer leur fidélisation.
+
+## 2. Objectifs techniques
+
+Nous devons :
+
+- Exploiter les différentes sources de données fournies.
+- Auditer, nettoyer, transformer et fusionner les données.
+- Effectuer une analyse exploratoire complète.
+- Identifier les caractéristiques associées à l'attrition.
+- Construire plusieurs modèles de Machine Learning supervisé.
+- Comparer objectivement leurs performances.
+- Améliorer les modèles grâce à des expérimentations documentées.
+- Sélectionner et justifier le modèle final.
+- Interpréter les résultats.
+- Proposer des recommandations concrètes à HumanForYou.
+- Intégrer une démarche éthique et durable durant l'ensemble du projet.
+
+Il s'agit d'un problème de classification binaire supervisée.
+
+La variable cible est Attrition :
+
+- No = 0 : le salarié reste.
+- Yes = 1 : le salarié quitte l'entreprise.
+
+Les caractéristiques décrivent principalement la situation des salariés en 2015. La cible représente leurs départs durant l'année 2016.
+
+## 3. Données disponibles
+
+Nous disposons de cinq fichiers :
+
+- general_data.csv : informations générales RH.
+- manager_survey_data.csv : évaluations des managers.
+- employee_survey_data.csv : satisfaction et qualité de vie au travail.
+- Fichier des horaires d'entrée.
+- Fichier des horaires de sortie.
+
+Les deux derniers fichiers sont contenus dans une archive in_out_time.zip.
+
+Les différents fichiers sont liés par EmployeeID.
+
+Les données sont générées et proviennent d'une étude de cas Kaggle. Il faudra tenir compte de cette particularité, notamment concernant les profils potentiellement répétés et les limites de généralisation.
+
+## 4. Livrables officiels
+
+Le projet exige :
+
+- Un document détaillé sur la démarche éthique.
+- Une bibliographie annotée justifiant les sources utilisées.
+- Un Notebook Jupyter intégrant l'ensemble de la démarche technique, à transmettre la veille de la soutenance.
+- Une présentation orale de 20 minutes.
+
+La présentation doit notamment expliquer la construction des jeux de données, les traitements effectués, les algorithmes choisis, les métriques, les améliorations expérimentées, le modèle retenu et les propositions finales.
+
+## 5. Méthodologie de réalisation
+
+Nous allons avancer progressivement :
+
+1. Cadrage et préparation de l'environnement.
+2. Collecte des données.
+3. Audit et contrôle de qualité.
+4. Nettoyage.
+5. Feature Engineering des badgeages.
+6. Fusion des données.
+7. Séparation des données de développement et de test.
+8. Analyse exploratoire EDA.
+9. Preprocessing.
+10. Entraînement des modèles.
+11. Évaluation.
+12. Optimisation.
+13. Sélection et test final.
+14. Interprétation des résultats.
+15. Recommandations RH.
+16. Éthique et durabilité.
+17. Bibliographie.
+18. Consolidation du Notebook Jupyter.
+19. Préparation de la soutenance.
+
+## 6. Consignes de travail
+
+- Vérifie toujours les fichiers et les résultats réellement disponibles avant de prendre une décision.
+- Ne modifie jamais les fichiers de données originaux.
+- N'invente aucune donnée, statistique, performance ou conclusion.
+- Ne considère pas une corrélation comme une preuve de causalité.
+- Ne provoque aucune fuite de données entre entraînement, validation et test.
+- Ne recherche pas artificiellement des performances élevées au détriment de la méthodologie.
+- Ne développe pas de fonctionnalités inutiles au sujet.
+- Ne crée pas d'infrastructure complexe, de chatbot, d'API ou d'application web sans besoin clairement justifié.
+- Tu peux t'inspirer de travaux académiques, de documentations officielles et de projets existants, en respectant leurs licences et en citant leurs sources.
+- Ne copie pas aveuglément une solution Kaggle.
+- Effectue les tests nécessaires pour vérifier chaque traitement.
+- Privilégie un code simple, professionnel, maintenable et reproductible.
+- Protège les données et ne les transmets pas inutilement à des services externes.
+
+## 7. Documentation pédagogique obligatoire
+
+Pour chaque étape, je veux une documentation en français expliquant :
+
+- Le problème que nous cherchons à résoudre.
+- Les notions théoriques utilisées.
+- Les différentes méthodes possibles.
+- La méthode retenue et les raisons du choix.
+- Les fonctions et bibliothèques utilisées.
+- Le fonctionnement du code, bloc par bloc et ligne par ligne lorsque nécessaire.
+- Les résultats réellement obtenus.
+- L'interprétation des tableaux et graphiques.
+- Les erreurs rencontrées et leur résolution.
+- Les tests effectués.
+- Les limites de la méthode.
+- Les questions potentielles du jury et leurs réponses.
+
+Je veux que les explications soient accessibles à une personne débutante en IA et Machine Learning.
+
+## 8. Organisation du travail
+
+Maintiens en permanence :
+
+- Un fichier ETAT_PROJET.md.
+- Un fichier PLAN_PROJET.md.
+- Un journal des décisions techniques.
+- Un journal des décisions éthiques.
+- Une bibliographie évolutive.
+- Un journal des expérimentations Machine Learning.
+
+La documentation doit être mise à jour à chaque étape pour qu'une nouvelle session Codex puisse reprendre le projet sans perdre le contexte.
+
+À la fin du projet, tout le travail technique et toutes les explications devront être consolidés dans un seul Notebook Jupyter principal : HumanForYou_Final.ipynb.
+
+Pour le moment, prends connaissance du projet, rédige son cadrage et son plan de réalisation. Ne commence pas encore l'entraînement des modèles. Je vais te transmettre les instructions détaillées pour chaque étape séparément.

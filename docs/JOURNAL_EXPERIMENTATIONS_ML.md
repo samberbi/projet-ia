@@ -1,0 +1,31 @@
+# Journal des expérimentations Machine Learning
+
+Ouvert le 3 décembre 2026.
+
+**Aucune expérimentation ML n'a été réalisée. Aucun modèle n'a été entraîné, évalué ou sélectionné.** Les statistiques descriptives du pré-audit ne sont pas des performances de modèle.
+
+Ce journal sera rempli à partir des étapes d'entraînement autorisées. Avant le premier essai, enregistrer le protocole : version et empreintes des données, groupes, partitions, graine, validation, métriques et règle de sélection. Le test réservé ne servira pas à choisir les essais.
+
+## Fiche à remplir pour chaque essai réel
+
+- Identifiant et date :
+- Question ou hypothèse :
+- Source du code et versions des bibliothèques :
+- Jeu de données, variables et version :
+- Groupes et partitions utilisés :
+- Prétraitement et lieu de son ajustement :
+- Modèle, hyperparamètres et graine :
+- Méthode de validation :
+- Métriques observées et variabilité :
+- Seuil et méthode de sélection du seuil :
+- Temps d'exécution et environnement :
+- Contrôles de fuite et vérifications :
+- Erreurs rencontrées et résolution :
+- Interprétation, limites et décision :
+- Emplacement des sorties reproductibles :
+
+Conserver les essais moins bons et les échecs utiles. Une amélioration n'est affirmée qu'après une comparaison équitable sous le même protocole. Le résultat final sur le test doit être clairement distingué des scores de développement.
+
+## Point d'étape — 3 décembre 2026, collecte et environnement
+
+Toujours aucune expérimentation ML. Les tests utilisent des exemples artificiels pour vérifier des fonctions, sans entraîner un modèle. Le XML des tests dans `results/metrics/` n'est pas une métrique prédictive. Le notebook de collecte n'effectue que les imports, contrôles de versions et d'intégrité, et l'affichage des dimensions.
