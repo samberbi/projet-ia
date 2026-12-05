@@ -26,3 +26,9 @@ L'état effectif, l'URL et la vérification du commit distant sont consignés à
 - `.gitattributes` conserve les octets des exports calculés afin que Git ne modifie pas leurs fins de ligne et n'invalide pas les empreintes enregistrées. Les espaces d'alignement générés par `pandas.info()` sont conservés.
 
 Les 45 tests et l'exécution du notebook sont consignés dans `verification_etape_05.json`. Les deux figures ont été ouvertes et revues : titres, axes, unités et corrélations lisibles, constante exclue de la matrice et aucune représentation de la cible.
+
+## Mise à jour de périmètre — étape 6
+
+Le nouveau code, notebook et les rapports de fusion peuvent rejoindre le dépôt. Le consolidé `data/processed/humanforyou_merged.csv`, les matrices X/y, les identifiants/groupes et le manifeste/affectations de séparation restent locaux et ignorés par Git. Les contrôles individuels de `results/metrics/fusion/` restent aussi exclus. Les résumés publiables indiquent seulement les dimensions et comptes de stratification ; les exemples de valeurs du notebook concernent le développement.
+
+La réservation du test s'applique prospectivement : aucune mise à jour publique des nouvelles affectations ni analyse de valeurs du test. Les sorties historiques déjà publiées lors des audits ne sont pas présentées comme n'ayant jamais exposé le jeu globalement.

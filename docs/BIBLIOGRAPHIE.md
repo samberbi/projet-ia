@@ -90,3 +90,13 @@ Ces références documentent les API et hypothèses, pas une preuve de performan
 | S018 | GitHub, [REST API repositories](https://docs.github.com/en/rest/repos/repos#create-a-repository-for-the-authenticated-user) | Création du dépôt public demandé avec le compte authentifié | Source technique de publication, pas une justification de choix statistique |
 
 Les liens directs essayés vers deux variantes de page d'agrégation pandas n'étaient pas accessibles ; aucune consultation de leur contenu n'est revendiquée. Les conventions de moyenne, médiane, std et ratios sont explicitées et testées sur des exemples calculables à la main.
+
+## Étape 6 — références officielles consultées le 5 décembre 2026
+
+| ID | Référence | Apport | Limites et choix influencés |
+|---|---|---|---|
+| S017, reconsultée | pandas, [merge](https://pandas.pydata.org/docs/reference/api/pandas.merge.html) | LEFT/OUTER, validate, indicator et traitement des clés nulles | Clés nulles rejetées ; cardinalité et conservation de cible contrôlées explicitement |
+| S019 | scikit-learn, [train_test_split](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html) | Graine, proportion et stratification | Fonction appliquée aux unités de groupes, pas directement aux lignes ; aucun support de groupe prétendu dans cet appel |
+| S020 | scikit-learn, [validation pour données groupées](https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-iterators-for-grouped-data) | Nécessité de séparer les groupes entre entraînement et évaluation | Adaptation au jeu actuel par groupes de même taille et cible cohérente ; futures validations croisées aussi groupées |
+
+La stratégie concrète est justifiée par les 1 470 groupes de trois réellement vérifiés, pas reprise aveuglément d'un exemple externe. Aucun papier n'est invoqué pour prétendre à une indépendance totale ou à une validation externe du jeu généré.

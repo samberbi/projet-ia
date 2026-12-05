@@ -70,3 +70,19 @@ Les journaux par colonne comportent comptes et exemples réels. Les CSV de suppr
 | T038 | Postes de nuit signalés, sans correction automatique de 24 h | Convention de rattachement non fournie | Cas de nuit testé ; zéro observé |
 | T039 | Export de onze indicateurs, usage compact et diagnostics séparés | Redondances algébriques ; pas onze prédicteurs indépendants | Corrélations sans cible et dictionnaire des rôles |
 | T040 | Publication publique sur demande explicite | L'utilisateur demande création GitHub et push ; données sources complètes toujours exclues | Voir PUBLICATION_GITHUB.md ; pas de push forcé |
+
+## Étape utilisateur 6 — fusion et séparation
+
+| ID | Décision | Justification | Contrôle |
+|---|---|---|---|
+| T041 | Référence RH et trois LEFT JOIN one_to_one par employee_id | Conserver la cohorte portant la cible ; ne pas dépendre de l'ordre | 4 410 lignes à chaque étape, colonnes 24→26→29→40, zéro non-appariement |
+| T042 | Six jointures externes de diagnostic avant fusion | Comparer les ensembles, pas seulement les dimensions | Clés string présentes et uniques ; 4 410 both dans chaque paire |
+| T043 | X_A 27 variables, X_B mêmes 27 +11, y/IDs/groupes séparés | Comparaison équitable ; empêcher la cible et les clés d'entrer dans X | Même masque de partition et égalité de la partie commune A/B |
+| T044 | Groupes repris du noyau de 22 caractéristiques de l'audit | Répétitions synthétiques, sans cible ni ID dans les signatures | 1 470 groupes de trois, correspondance bijective avec l'audit |
+| T045 | Split 80/20 stratifié au niveau des groupes, seed=42 | Tailles de groupes égales, labels cohérents ; pas de tirage naïf par lignes | Développement 3 528 / test 882 ; zéro groupe commun, aucun essai de graines |
+| T046 | Affectations et exports figés avec fingerprints | Empêcher changement silencieux du test ou de ses artefacts | Réexécution sans nouveau tirage, modifications de politique/données bloquées |
+| T047 | load_development comme entrée des étapes suivantes | Éviter de charger le test pour l'EDA et les prétraitements | Test automatique bloquant toute lecture de final_test par ce chargeur |
+| T048 | Disponibilité 2015 vérifiée ou déclarée selon la source | Timestamps badgeages contrôlables ; RH sans horodatage individuel | Ledger temporel des 38 prédicteurs, limite de disponibilité explicitée |
+| T049 | Conserver partitions et contrôles individuels locaux | Nouvelle consigne de réservation du test | data/processed et results/metrics/fusion non ajoutés à Git |
+
+Une première erreur d'accès à une colonne d'agrégat `nunique` a été corrigée par l'accès explicite `labels['nunique']`, avant tout premier tirage. Les 58 tests et la réexécution du notebook sont consignés dans `verification_etape_06.json`.

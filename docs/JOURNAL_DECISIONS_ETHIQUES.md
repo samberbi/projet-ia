@@ -58,3 +58,16 @@ Les taux de manque selon le genre et l'organisation servent uniquement au diagno
 | E026 | Publication publique | L'utilisateur autorise explicitement le dépôt public et le push des travaux | Les sorties calculées et exemples sont inclus ; sources complètes et venv restent exclus ; périmètre documenté |
 
 Cette instruction de publication modifie le périmètre de partage précédemment local. Elle ne constitue pas une autorisation d'inventer une licence sur les sources ou une conclusion prédictive. La construction des variables n'interprète pas Attrition et ne change pas les originaux.
+
+## Étape utilisateur 6 — réservation du test
+
+| ID | Enjeu | Décision | Limite |
+|---|---|---|---|
+| E027 | Comparaison loyale | Même cohorte, y, groupes et split pour A/B | Aucun score de modèle utilisé pour déterminer la séparation |
+| E028 | Présentation honnête du test | Déclarer les audits/explorations globales antérieurs | Le test n'est pas rétroactivement aveugle ni une cohorte externe |
+| E029 | Protection prospective | Aucun exemple individuel de test affiché ; partitions et affectations restent locales | Protection méthodologique et hashes, pas une interdiction d'accès Windows |
+| E030 | Non-invention de la réponse | Cible manquante/inattendue bloque ; aucun remplissage | No/Yes seulement, y séparé des X |
+| E031 | Temporalité et transparence | Distinguer timestamps 2015 vérifiés et photographie RH déclarée | Disponibilité individuelle RH non certifiable indépendamment |
+| E032 | Groupes et variables personnelles | Signatures sans cible ; variables personnelles non validées d'office comme prédicteurs | Leur inclusion finale sera justifiée sur développement avec évaluation éthique |
+
+Le partage public du code et des rapports ne s'étend pas aux nouvelles partitions ni aux identifiants de test. Les seuls exemples individuels du notebook de fusion appartiennent au développement. Aucune conclusion causale ni discrimination de salarié n'est produite.

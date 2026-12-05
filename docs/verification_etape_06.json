@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-05T14:19:26.881950+00:00",
+  "status": "passed",
+  "fresh_kernel": true,
+  "code_cells_executed": 7,
+  "pytest_exit_code": 0,
+  "pytest_output": "..........................................................               [100%]\n58 passed in 6.52s",
+  "raw_and_intermediate_unchanged": true,
+  "existing_split_and_exports_unchanged": true,
+  "same_split_A_B": true,
+  "groups_disjoint": true,
+  "merged_shape": [
+    4410,
+    40
+  ],
+  "split_counts_only": [
+    {
+      "partition": "development",
+      "salaries": 3528,
+      "groupes": 1176,
+      "cible_0": 2958,
+      "cible_1": 570,
+      "pourcentage_depart_controle_stratification": 16.156462585034014,
+      "colonnes_X_A": 27,
+      "colonnes_X_B": 38
+    },
+    {
+      "partition": "final_test",
+      "salaries": 882,
+      "groupes": 294,
+      "cible_0": 741,
+      "cible_1": 141,
+      "pourcentage_depart_controle_stratification": 15.98639455782313,
+      "colonnes_X_A": 27,
+      "colonnes_X_B": 38
+    }
+  ],
+  "seed": 42,
+  "statistical_preprocessing_fitted": false,
+  "model_trained": false,
+  "test_used_for_model_selection": false,
+  "individual_test_rows_displayed": false,
+  "private_artifacts_folder": "data/processed/",
+  "duration_seconds": 16.05
+}

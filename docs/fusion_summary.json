@@ -1,0 +1,130 @@
+{
+  "created_at_utc": "2026-12-05T14:19:16.792994+00:00",
+  "input_sha256": {
+    "data\\intermediate\\general_data.csv": "387f610431456f9f897969c3248c9af4882409cdfac6bd0b47c2ebe4f369b96e",
+    "data\\intermediate\\manager_survey_data.csv": "8035d04132c5d6d3a6912e26db5d4da785d368c27dc959438c449ff93e4d13c8",
+    "data\\intermediate\\employee_survey_data.csv": "cdc10d6b7f4c679ac75395a2041c31cbf7426c4ad487e504e50287d21932c49c",
+    "data\\intermediate\\employee_attendance_features.csv": "9179dd919bdc77844f349e8ecd8de99df5f0f0556d83f31335507ecb4b831145"
+  },
+  "global_statistical_imputation": false,
+  "model_trained": false,
+  "merged_shape": [
+    4410,
+    40
+  ],
+  "features_A": 27,
+  "features_B": 38,
+  "joins": [
+    {
+      "source_ajoutee": "manager_survey_data.csv",
+      "lignes_avant": 4410,
+      "lignes_apres": 4410,
+      "colonnes_avant": 24,
+      "colonnes_apres": 26,
+      "salaries_uniques": 4410,
+      "correspondances_manquantes": 0,
+      "attrition_identique": true,
+      "cardinalite": "one_to_one"
+    },
+    {
+      "source_ajoutee": "employee_survey_data.csv",
+      "lignes_avant": 4410,
+      "lignes_apres": 4410,
+      "colonnes_avant": 26,
+      "colonnes_apres": 29,
+      "salaries_uniques": 4410,
+      "correspondances_manquantes": 0,
+      "attrition_identique": true,
+      "cardinalite": "one_to_one"
+    },
+    {
+      "source_ajoutee": "attendance",
+      "lignes_avant": 4410,
+      "lignes_apres": 4410,
+      "colonnes_avant": 29,
+      "colonnes_apres": 40,
+      "salaries_uniques": 4410,
+      "correspondances_manquantes": 0,
+      "attrition_identique": true,
+      "cardinalite": "one_to_one"
+    }
+  ],
+  "employees": 4410,
+  "target_encoding": {
+    "No": 0,
+    "Yes": 1
+  },
+  "temporal_badges": [
+    {
+      "source": "in_time.csv",
+      "colonnes_dates": 261,
+      "invalides": 0,
+      "timestamps_hors_2015": 0,
+      "debut": "2015-01-02 08:52:38",
+      "fin": "2015-12-31 11:03:19"
+    },
+    {
+      "source": "out_time.csv",
+      "colonnes_dates": 261,
+      "invalides": 0,
+      "timestamps_hors_2015": 0,
+      "debut": "2015-01-02 14:45:23",
+      "fin": "2015-12-31 21:56:13"
+    }
+  ],
+  "temporal_limit": "RH/enquêtes datés par l'énoncé ; absence d'horodatage individuel empêchant une certification indépendante de disponibilité",
+  "split": [
+    {
+      "partition": "development",
+      "salaries": 3528,
+      "groupes": 1176,
+      "cible_0": 2958,
+      "cible_1": 570,
+      "pourcentage_depart_controle_stratification": 16.156462585034014,
+      "colonnes_X_A": 27,
+      "colonnes_X_B": 38
+    },
+    {
+      "partition": "final_test",
+      "salaries": 882,
+      "groupes": 294,
+      "cible_0": 741,
+      "cible_1": 141,
+      "pourcentage_depart_controle_stratification": 15.98639455782313,
+      "colonnes_X_A": 27,
+      "colonnes_X_B": 38
+    }
+  ],
+  "group_columns": [
+    "age",
+    "business_travel",
+    "department",
+    "distance_from_home",
+    "education",
+    "education_field",
+    "employee_count",
+    "gender",
+    "job_level",
+    "job_role",
+    "marital_status",
+    "monthly_income",
+    "over_18",
+    "percent_salary_hike",
+    "standard_hours",
+    "stock_option_level",
+    "training_times_last_year",
+    "years_at_company",
+    "years_since_last_promotion",
+    "years_with_current_manager",
+    "job_involvement",
+    "performance_rating"
+  ],
+  "groups_total": 1470,
+  "groups_disjoint": true,
+  "same_split_A_B": true,
+  "seed": 42,
+  "test_fraction": 0.2,
+  "split_status": "frozen",
+  "split_manifest_path": "data/processed/split_manifest.json",
+  "inputs_unchanged": true
+}

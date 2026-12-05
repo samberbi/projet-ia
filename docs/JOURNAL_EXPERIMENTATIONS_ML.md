@@ -41,3 +41,9 @@ Aucun modèle ni imputeur statistique entraîné. Les types, noms et NA sont har
 ## Étape 5 — feature engineering
 
 Onze indicateurs de présence calculés sans interpréter la cible. Seuil >9 h fixé comme convention descriptive, sensibilité 8/10 h seulement ; pas de sélection par performance. Le futur essai avec/sans badgeages devra utiliser les mêmes partitions par groupes et métriques, sans sélectionner les variables sur le test. Aucun modèle ni score prédictif produit à cette étape.
+
+## Étape utilisateur 6 — protocole de comparaison figé
+
+Versions A/B préparées avec 27/38 caractéristiques, y et clés séparés. Split commun 80/20 par groupes stratifiés, graine 42 : 3 528 salariés / 1 176 groupes en développement, 882 / 294 au test. Affectations enregistrées localement et verrouillées ; pas de recherche de graines ou de score comparatif. Les taux de cible affichés sont des contrôles de stratification, pas des performances.
+
+Aucun modèle, imputeur, scaler ou sélection de variables appris. Les prochaines expériences utiliseront exclusivement load_development() et une validation croisée respectant les groupes ; le test attendra l'évaluation finale d'une procédure figée. Les analyses globales antérieures restent une limite déclarée.

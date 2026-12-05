@@ -2,7 +2,7 @@
 
 Dépôt GitHub public : [samberbi/projet-ia](https://github.com/samberbi/projet-ia), créé et poussé sur demande de l'utilisateur.
 
-Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : feature engineering des badgeages terminé, sans imputation statistique ni modèle entraîné.** Les sources sont intactes ; les versions harmonisées et les indicateurs annuels sont dans `data/intermediate/`.
+Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : fusion terminée et test final réservé par groupes, sans prétraitement statistique ni modèle ajusté.** Les sources sont intactes ; les données consolidées et partitions restent locales dans `data/processed/`.
 
 ## Démarrage sur ce PC Windows
 
@@ -118,6 +118,35 @@ git commit -m "Decrire ici l'etape realisee"
 `status` liste les changements, `diff` montre leur contenu et `commit` enregistre localement une version des fichiers ajoutés. Examiner les changements avant chaque enregistrement et ne pas utiliser `git add -f` pour forcer l'ajout des données ignorées. Le dépôt contient un premier enregistrement de la collecte et de l'environnement.
 
 ## Suivi et pédagogie
+
+Le dernier notebook est `notebooks/04_Fusion_Datasets.ipynb` :
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/04_Fusion_Datasets.ipynb
+```
+
+Rapport : `docs/RAPPORT_FUSION.md` ; pédagogie : `docs/ETAPE_06_PEDAGOGIE.md` ; contrôle réel : `docs/verification_etape_06.json`. Le consolidé local `data/processed/humanforyou_merged.csv` contient 4 410 salariés et 40 colonnes. Les versions X_A (27 variables) et X_B (38) partagent les mêmes lignes, y, identifiants/groupes et partitions.
+
+Le découpage 80/20 est stratifié au niveau des 1 470 groupes de trois, avec graine 42 : 3 528 salariés de développement et 882 réservés au test. Les affectations et empreintes sont figées dans `data/processed/split_assignments.csv` et `split_manifest.json`. La réexécution conserve ces affectations ; aucune graine ni frontière ne doit être changée pour obtenir de meilleurs scores. Les contrôles individuels de fusion et toutes les données traitées/partitions restent exclus de Git.
+
+Pour les prochaines analyses, depuis la racine du projet :
+
+```python
+from pathlib import Path
+import sys
+ROOT = Path.cwd()
+sys.path.insert(0, str(ROOT / "src"))
+from merge_datasets import load_development
+X_A, X_B, y, controls = load_development(ROOT)
+```
+
+Ce chargeur ne lit aucun fichier de test. Le consolidé complet et les anciens notebooks globaux servent à la traçabilité, pas à guider la prochaine EDA. Le test ne servira ni aux imputations, ni aux échelles, variables, algorithmes, hyperparamètres ou seuils. L'audit global antérieur reste une limite déclarée : le test n'était pas aveugle depuis le début. Les plis de validation du développement devront aussi respecter les groupes.
+
+```powershell
+.\.venv\Scripts\python.exe src/verify_merging.py
+```
+
+Cette commande contrôle les jointures, l'exécution du notebook et la stabilité des exports figés. Elle ne lance aucun modèle ni analyse des caractéristiques du test.
 
 Le dernier notebook est `notebooks/03_Feature_Engineering_Badgeages.ipynb` :
 

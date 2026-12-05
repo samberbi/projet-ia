@@ -1,10 +1,10 @@
 # État du projet — HumanForYou
 
-Dernière mise à jour : après le feature engineering du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_05.json`.
+Dernière mise à jour : après la fusion et la séparation du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_06.json`.
 
 ## Position actuelle
 
-Le cadrage, la collecte, l'environnement, l'audit, le nettoyage structurel et l'étape 5 de feature engineering des badgeages sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. Le dépôt public demandé est créé et poussé : https://github.com/samberbi/projet-ia ; voir `docs/PUBLICATION_GITHUB.md` pour le périmètre et la vérification.
+Les étapes jusqu'à l'étape utilisateur 6 (fusion et réservation du test) sont réalisées. Le projet autonome se trouve dans `HumanForYou/`. Le dataset est consolidé et le split par groupes est figé ; aucun prétraitement statistique ni modèle n'a été ajusté. Le dépôt public est https://github.com/samberbi/projet-ia ; les données traitées, affectations et fichiers du test final restent locaux et exclus de Git.
 
 ## Réalisé
 
@@ -90,13 +90,32 @@ L'archive contient `in_time.csv` et `out_time.csv` : chacun a 261 colonnes de da
 - Rapport `docs/RAPPORT_BADGEAGES.md`, pédagogie `docs/ETAPE_05_PEDAGOGIE.md`, exemples réels et statistiques dans `results/metrics/badgeages/`, deux figures revues visuellement dans `results/figures/badgeages/`.
 - Originaux et données nettoyées inchangés ; aucune comparaison à Attrition ni modèle. L'apport des variables devra être testé plus tard avec/sans badgeages sous un protocole identique.
 
-## Décisions encore ouvertes après feature engineering
+## Étape utilisateur 6 — fusion et séparation terminées
 
-Traitement final des répétitions ; construction des groupes ; règles de badgeage ; variables personnelles utilisées pour prédire ou auditer ; proportions des partitions ; validation ; métrique principale ; coûts métier des erreurs ; modèles et budgets d'optimisation. La date de soutenance et les éventuels formats imposés restent inconnus et ne bloquent pas le cadrage.
+- Notebook `notebooks/04_Fusion_Datasets.ipynb` exécuté dans un noyau neuf : 7 cellules de code sans erreur ; suite de 58 tests réussie.
+- Code `src/merge_datasets.py`, tests `tests/test_merging.py`, vérification `src/verify_merging.py`.
+- Quatre sources annuelles : clés string présentes, uniques, mêmes ensembles. Les six comparaisons externes n'ont trouvé aucun identifiant propre à un seul côté.
+- Trois LEFT JOIN par employee_id avec validate=one_to_one : 4 410 lignes à chaque étape, colonnes 24→26→29→40. Aucun salarié multiplié, correspondance manquante ou changement de cible.
+- Consolidé demandé : `data/processed/humanforyou_merged.csv` (4 410 × 40), sans imputation, cible textuelle conservée pour traçabilité. Ne pas le charger pour l'EDA suivante.
+- A : 27 caractéristiques RH/managers/satisfaction ; B : mêmes 27 + 11 badgeages, soit 38. Identifiant, cible, groupe et partition exclus des X ; y encodé No=0/Yes=1 séparément, identifiants et groupes gardés pour les contrôles.
+- Même split pour A/B, stratifié sur les 1 470 groupes de trois : développement 3 528 salariés / 1 176 groupes (570 départs) ; test 882 salariés / 294 groupes (141 départs). Graine 42, aucun groupe partagé, aucune recherche de graine.
+- Groupes construits sur le noyau de 22 caractéristiques déjà défini dans l'audit, sans cible, ID ou badgeages. Les groupes après harmonisation correspondent exactement aux groupes de l'audit ; la cible sert seulement au contrôle de cohérence et à la stratification.
+- Affectations et verrou : `data/processed/split_assignments.csv`, `split_manifest.json`. Réexécution sans nouveau tirage ; données, politique ou artefacts figés modifiés entraînent un blocage, pas une nouvelle séparation.
+- Développement : `data/processed/development/` ; test final : `data/processed/final_test/`. Les deux contiennent X_A, X_B, y et ids_and_groups séparés. Tous ces fichiers sont ignorés par Git.
+- Entrée obligatoire de la prochaine EDA : `load_development(ROOT)` dans `src/merge_datasets.py`, qui ne lit aucun fichier de test. La validation croisée ultérieure devra aussi respecter les groupes.
+- Chronologie badgeages vérifiée intégralement en 2015. RH/enquêtes datés par le sujet ; disponibilité individuelle non certifiable indépendamment faute d'horodatages. Aucun prédicteur explicitement postérieur à 2015 ajouté.
+- Aucun exemple individuel de test affiché ; contrôle de valeurs sources pour trois salariés de développement. Les comptes de classes de constitution ne sont pas des scores de modèle.
+- Rapport `docs/RAPPORT_FUSION.md`, pédagogie `docs/ETAPE_06_PEDAGOGIE.md`, synthèse `docs/fusion_summary.json`, preuve d'exécution `docs/verification_etape_06.json`. Contrôles détaillés locaux dans `results/metrics/fusion/`.
+- Sources brutes et intermédiaires inchangées ; les affectations et exports déjà figés restent identiques après réexécution. Aucun imputeur, scaler, encodeur appris, choix de variables ou modèle sur le test.
+- Limite à conserver : le jeu a été exploré et audité globalement avant sa réservation ; le test n'était pas inconnu depuis l'origine. Désormais, aucune sélection ou EDA guidant la modélisation ne doit l'utiliser. Les anciens notebooks globaux restent des traces historiques, pas le point de départ analytique des prochaines étapes.
+
+## Décisions ouvertes après réservation du test
+
+Validation croisée par groupes au sein du développement ; variables personnelles et redondances à retenir après EDA de développement ; métrique principale, coûts métier, algorithmes et budgets d'optimisation. La proportion 80/20, la graine 42 et l'affectation des groupes sont désormais figées ; ne pas les changer pour améliorer un résultat. Date de soutenance et éventuels formats imposés encore inconnus.
 
 ## Prochaine action
 
-Publication publique terminée et vérifiée. Attendre les instructions de l'étape suivante (fusion des données). Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement sans ces instructions.
+Attendre les instructions de l'EDA sur les données de développement exclusivement. Ne pas ajuster d'imputation, standardisation, sélection, modèle, hyperparamètres ou seuil sur le test final. Ne pas créer une nouvelle séparation. Aucun entraînement avant les étapes autorisées.
 
 ## Reprise par une nouvelle session
 
