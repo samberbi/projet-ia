@@ -1,0 +1,12 @@
+﻿regle,observations_signalees,action,limite
+age_plausibilite_120,0,Conserver et signaler ; aucune correction sans valeur vraie,"Plausibilité d'audit, aucune valeur connue pour corriger"
+age_moins_18,0,Conserver et signaler ; aucune correction sans valeur vraie,"Signal de cohorte, pas une règle juridique"
+revenu_positif,0,Conserver et signaler ; aucune correction sans valeur vraie,Domaine numérique certain
+contrat_quotidien,0,Conserver et signaler ; aucune correction sans valeur vraie,Durée quotidienne
+anciennete_experience,0,Conserver et signaler ; aucune correction sans valeur vraie,Définitions à vérifier si conflit
+manager_anciennete,0,Conserver et signaler ; aucune correction sans valeur vraie,Ne pas choisir arbitrairement le champ à corriger
+promotion_anciennete,0,Conserver et signaler ; aucune correction sans valeur vraie,Sous hypothèse d'événement interne ; sens ambigu
+experience_age,0,Conserver et signaler ; aucune correction sans valeur vraie,Relation de plausibilité
+anciennete_age,0,Conserver et signaler ; aucune correction sans valeur vraie,Relation de plausibilité
+experience_avant_18,0,Conserver et signaler ; aucune correction sans valeur vraie,Pas une erreur démontrée
+over_18_strict,24,Conserver et signaler ; aucune correction sans valeur vraie,Convention >18 ou >=18 non résolue ; conserver

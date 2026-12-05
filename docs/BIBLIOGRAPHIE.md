@@ -80,3 +80,13 @@ Les licences de redistribution documentaire ne sont pas auditées ici ; les lien
 | S011, reconsultée | scikit-learn, [Data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) | Différer l'ajustement des imputeurs aux données d'apprentissage dans le pipeline | Le jeu a déjà été audité globalement ; cette exposition reste déclarée |
 
 Ces références documentent les API et hypothèses, pas une preuve de performance ni une vérité sur les valeurs absentes. Le code de nettoyage est propre au projet ; aucune solution Kaggle n'est reprise et aucun composant supplémentaire n'est installé.
+
+## Étape 5 — références consultées le 5 décembre 2026
+
+| ID | Référence primaire | Apport | Limite |
+|---|---|---|---|
+| S016 | pandas, [melt](https://pandas.pydata.org/docs/reference/api/pandas.melt.html) | Passage wide/long avec id_vars, value_vars et noms explicites | La réorganisation ne valide pas les timestamps et ne doit pas supprimer les NA sans justification |
+| S017 | pandas, [merge](https://pandas.pydata.org/docs/reference/api/pandas.merge.html) | Jointure externe, clé composée, validate et indicator | L'indicateur de clé ne mesure pas la présence des valeurs ; clés nulles refusées avant rapprochement |
+| S018 | GitHub, [REST API repositories](https://docs.github.com/en/rest/repos/repos#create-a-repository-for-the-authenticated-user) | Création du dépôt public demandé avec le compte authentifié | Source technique de publication, pas une justification de choix statistique |
+
+Les liens directs essayés vers deux variantes de page d'agrégation pandas n'étaient pas accessibles ; aucune consultation de leur contenu n'est revendiquée. Les conventions de moyenne, médiane, std et ratios sont explicitées et testées sur des exemples calculables à la main.

@@ -1,0 +1,83 @@
+﻿regle,fichier,description,nature,observations_affectees,denominateur,gravite_si_presente,recommandation
+NUM_Age,general_data.csv,Age : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_Age,general_data.csv,Age : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_Age,general_data.csv,Age : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_DistanceFromHome,general_data.csv,DistanceFromHome : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_DistanceFromHome,general_data.csv,DistanceFromHome : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_DistanceFromHome,general_data.csv,DistanceFromHome : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_Education,general_data.csv,Education : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_Education,general_data.csv,Education : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_Education,general_data.csv,Education : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_EmployeeCount,general_data.csv,EmployeeCount : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_EmployeeCount,general_data.csv,EmployeeCount : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_EmployeeCount,general_data.csv,EmployeeCount : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_JobLevel,general_data.csv,JobLevel : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_JobLevel,general_data.csv,JobLevel : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_JobLevel,general_data.csv,JobLevel : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_MonthlyIncome,general_data.csv,MonthlyIncome : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_MonthlyIncome,general_data.csv,MonthlyIncome : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_MonthlyIncome,general_data.csv,MonthlyIncome : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_NumCompaniesWorked,general_data.csv,NumCompaniesWorked : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_NumCompaniesWorked,general_data.csv,NumCompaniesWorked : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_NumCompaniesWorked,general_data.csv,NumCompaniesWorked : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_PercentSalaryHike,general_data.csv,PercentSalaryHike : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_PercentSalaryHike,general_data.csv,PercentSalaryHike : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_PercentSalaryHike,general_data.csv,PercentSalaryHike : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_StandardHours,general_data.csv,StandardHours : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_StandardHours,general_data.csv,StandardHours : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_StandardHours,general_data.csv,StandardHours : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_StockOptionLevel,general_data.csv,StockOptionLevel : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_StockOptionLevel,general_data.csv,StockOptionLevel : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_StockOptionLevel,general_data.csv,StockOptionLevel : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_TotalWorkingYears,general_data.csv,TotalWorkingYears : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_TotalWorkingYears,general_data.csv,TotalWorkingYears : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_TotalWorkingYears,general_data.csv,TotalWorkingYears : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_TrainingTimesLastYear,general_data.csv,TrainingTimesLastYear : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_TrainingTimesLastYear,general_data.csv,TrainingTimesLastYear : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_TrainingTimesLastYear,general_data.csv,TrainingTimesLastYear : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_YearsAtCompany,general_data.csv,YearsAtCompany : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_YearsAtCompany,general_data.csv,YearsAtCompany : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_YearsAtCompany,general_data.csv,YearsAtCompany : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_YearsSinceLastPromotion,general_data.csv,YearsSinceLastPromotion : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_YearsSinceLastPromotion,general_data.csv,YearsSinceLastPromotion : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_YearsSinceLastPromotion,general_data.csv,YearsSinceLastPromotion : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_YearsWithCurrManager,general_data.csv,YearsWithCurrManager : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_YearsWithCurrManager,general_data.csv,YearsWithCurrManager : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_YearsWithCurrManager,general_data.csv,YearsWithCurrManager : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_JobInvolvement,manager_survey_data.csv,JobInvolvement : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_JobInvolvement,manager_survey_data.csv,JobInvolvement : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_JobInvolvement,manager_survey_data.csv,JobInvolvement : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_PerformanceRating,manager_survey_data.csv,PerformanceRating : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_PerformanceRating,manager_survey_data.csv,PerformanceRating : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_PerformanceRating,manager_survey_data.csv,PerformanceRating : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_EnvironmentSatisfaction,employee_survey_data.csv,EnvironmentSatisfaction : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_EnvironmentSatisfaction,employee_survey_data.csv,EnvironmentSatisfaction : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_EnvironmentSatisfaction,employee_survey_data.csv,EnvironmentSatisfaction : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_JobSatisfaction,employee_survey_data.csv,JobSatisfaction : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_JobSatisfaction,employee_survey_data.csv,JobSatisfaction : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_JobSatisfaction,employee_survey_data.csv,JobSatisfaction : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+NUM_WorkLifeBalance,employee_survey_data.csv,WorkLifeBalance : valeur renseignée non numérique,format,0,4410,Élevée,Vérifier à la source avant correction
+NEG_WorkLifeBalance,employee_survey_data.csv,WorkLifeBalance : valeur négative,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+INT_WorkLifeBalance,employee_survey_data.csv,WorkLifeBalance : non entier malgré la granularité entière attendue/observée,règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+DOM_Attrition,general_data.csv,Attrition : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+DOM_BusinessTravel,general_data.csv,BusinessTravel : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+DOM_Education,general_data.csv,Education : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+DOM_JobLevel,general_data.csv,JobLevel : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+DOM_EmployeeCount,general_data.csv,EmployeeCount : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+DOM_MaritalStatus,general_data.csv,MaritalStatus : valeur hors domaine annoncé ou traduit du sujet,domaine,0,4410,Élevée,Vérifier à la source avant correction
+SCORE_JobInvolvement,manager_survey_data.csv,JobInvolvement : score hors des entiers 1 à 4,domaine,0,4410,Élevée,Vérifier à la source avant correction
+SCORE_PerformanceRating,manager_survey_data.csv,PerformanceRating : score hors des entiers 1 à 4,domaine,0,4410,Élevée,Vérifier à la source avant correction
+SCORE_EnvironmentSatisfaction,employee_survey_data.csv,EnvironmentSatisfaction : score hors des entiers 1 à 4,domaine,0,4410,Élevée,Vérifier à la source avant correction
+SCORE_JobSatisfaction,employee_survey_data.csv,JobSatisfaction : score hors des entiers 1 à 4,domaine,0,4410,Élevée,Vérifier à la source avant correction
+SCORE_WorkLifeBalance,employee_survey_data.csv,WorkLifeBalance : score hors des entiers 1 à 4,domaine,0,4410,Élevée,Vérifier à la source avant correction
+AGE_PLAUSIBILITE,general_data.csv,"Âge <=0 ou >120 : borne d'audit, pas une règle légale",règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+AGE_MOINS18,general_data.csv,"Âge inférieur à 18 ans : vérification de cohorte, pas conclusion juridique",règle de plausibilité,0,4410,Modérée,Vérifier à la source avant correction
+REVENU_POSITIF,general_data.csv,Salaire nul ou négatif,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+CONTRAT_QUOTIDIEN,general_data.csv,"Heures contractuelles hors ]0,24]",règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+ANCIENNETE_EXPERIENCE,general_data.csv,Ancienneté supérieure à l'expérience déclarée : périmètres à vérifier,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+MANAGER_ANCIENNETE,general_data.csv,Durée avec manager supérieure à l'ancienneté,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+PROMOTION_ANCIENNETE,general_data.csv,"Temps depuis événement de carrière supérieur à l'ancienneté, sous hypothèse d'événement interne",règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+EXPERIENCE_AGE,general_data.csv,Expérience supérieure à l'âge,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+ANCIENNETE_AGE,general_data.csv,Ancienneté supérieure à l'âge,règle de plausibilité,0,4410,Élevée,Vérifier à la source avant correction
+EXPERIENCE_AVANT18,general_data.csv,Expérience impliquant un début avant 18 ans selon années entières ; pas une erreur démontrée,signal exploratoire,0,4410,Faible,Conserver ; demander la définition de l'expérience et ne pas imposer arbitrairement un début à 18 ans
+OVER18_STRICT,general_data.csv,Over18=Y avec Age<=18 : ambiguïté >18 ou >=18,ambiguïté sémantique,24,4410,Modérée,Clarifier la convention ; ne pas changer Age ou Over18 sans preuve

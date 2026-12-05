@@ -1,0 +1,6 @@
+﻿fichier,cle_lue,identifiants_manquants,identifiants_distincts,identifiants_repetes_excedentaires,lignes_id_repetes,ids_non_entiers_positifs
+general_data.csv,EmployeeID,0,4410,0,0,0
+manager_survey_data.csv,EmployeeID,0,4410,0,0,0
+employee_survey_data.csv,EmployeeID,0,4410,0,0,0
+in_time.csv,Unnamed: 0,0,4410,0,0,0
+out_time.csv,Unnamed: 0,0,4410,0,0,0

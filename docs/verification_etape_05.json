@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-05T13:57:54.135954+00:00",
+  "status": "passed",
+  "fresh_kernel": true,
+  "code_cells_executed": 7,
+  "pytest_exit_code": 0,
+  "pytest_output": ".............................................                            [100%]\n45 passed in 7.19s",
+  "raw_and_cleaned_unchanged": true,
+  "input_sha256": {
+    "data\\raw\\employee_survey_data.csv": "977dd83c8c96d116d5e330015dd15f01e41659bf6f64ea4beb9e340bad303ccb",
+    "data\\raw\\general_data.csv": "24cda1ad8364b860744bc87674bcd052fe3349a21aa2926a7232792f6688ea6e",
+    "data\\raw\\in_out_time.zip": "0b43d8aa964b75a24794e51ef47dd6ba3eba443b11f1ae930471adb5287a76da",
+    "data\\raw\\in_time.csv": "d14c8b33188a42aabb0355469df0a23b081a7043e7d4cec8b2d7d2157648c9d8",
+    "data\\raw\\manager_survey_data.csv": "bcc7f475987560a3a2a756fc6460ee7e1f933467f74819267baf40bf44d5be38",
+    "data\\raw\\out_time.csv": "7170702fa1583f93b476d975f3c22de0c87e79a928218eade14b984d0e134948",
+    "data\\intermediate\\employee_survey_data.csv": "cdc10d6b7f4c679ac75395a2041c31cbf7426c4ad487e504e50287d21932c49c",
+    "data\\intermediate\\general_data.csv": "387f610431456f9f897969c3248c9af4882409cdfac6bd0b47c2ebe4f369b96e",
+    "data\\intermediate\\in_time.csv": "e78d297e266272d198b76a3580d7baf18bc41cf19f00e833734149c9ac9b4915",
+    "data\\intermediate\\manager_survey_data.csv": "8035d04132c5d6d3a6912e26db5d4da785d368c27dc959438c449ff93e4d13c8",
+    "data\\intermediate\\manifest_nettoyage.json": "a9dc94b000fd595e1384d5d74308d1a3a809d4967734d2e10db0fc746a70fb94",
+    "data\\intermediate\\out_time.csv": "140054bb07a63215f9040573822a548ece8e16b4e7e2d097af1cd6ce95e44685",
+    "data\\intermediate\\schema_nettoyage.json": "955ce8385821546937cd42bae6d1ec38ffe4b451ee51edac6b5e68bda973e3cc"
+  },
+  "feature_export": {
+    "path": "data/intermediate/employee_attendance_features.csv",
+    "size_bytes": 641853,
+    "sha256": "9179dd919bdc77844f349e8ecd8de99df5f0f0556d83f31335507ecb4b831145",
+    "roundtrip_passed": true
+  },
+  "feature_shape": [
+    4410,
+    12
+  ],
+  "figures_validated": [
+    "results\\figures\\badgeages\\correlations_features.png",
+    "results\\figures\\badgeages\\distributions_features.png"
+  ],
+  "duration_seconds": 19.78,
+  "model_trained": false
+}

@@ -1,0 +1,4 @@
+﻿employee_id,jours_valides_depuis_wide,moyenne_depuis_wide,mediane_depuis_wide,ecart_type_depuis_wide,longues_depuis_wide,controle_agregat
+1,232,7.373650622605364,7.397222222222222,0.28322436713023424,0,exact à la précision flottante
+2,236,7.718968926553672,7.71875,0.31335090741272625,0,exact à la précision flottante
+3,242,7.013240358126722,6.982638888888889,0.3115511391897782,0,exact à la précision flottante

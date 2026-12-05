@@ -37,3 +37,7 @@ Aucun modèle entraîné, aucune partition sauvegardée et aucune optimisation. 
 ## Étape utilisateur 4 — nettoyage structurel
 
 Aucun modèle ni imputeur statistique entraîné. Les types, noms et NA sont harmonisés de façon déterministe ; les quartiles IQR calculés servent uniquement au contrôle descriptif et ne remplissent aucune cellule. Le choix d'un imputeur futur et ses paramètres restent à valider sur les données de développement, avec apprentissage dans chaque pli et respect des groupes de profils.
+
+## Étape 5 — feature engineering
+
+Onze indicateurs de présence calculés sans interpréter la cible. Seuil >9 h fixé comme convention descriptive, sensibilité 8/10 h seulement ; pas de sélection par performance. Le futur essai avec/sans badgeages devra utiliser les mêmes partitions par groupes et métriques, sans sélectionner les variables sur le test. Aucun modèle ni score prédictif produit à cette étape.

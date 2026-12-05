@@ -1,0 +1,6 @@
+# Conserver les octets des résultats auxquels les manifestes font référence.
+results/** -text whitespace=cr-at-eol
+data/intermediate/employee_attendance_features.csv -text whitespace=cr-at-eol
+data/intermediate/employee_attendance_features.schema.json -text
+# Sorties brutes de pandas.info : espaces d'alignement intentionnels.
+results/metrics/audit/*_info.txt -whitespace

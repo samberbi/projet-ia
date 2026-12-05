@@ -1,0 +1,13 @@
+﻿variable,manquants
+employee_id,0
+AverageDailyHours,0
+MedianDailyHours,0
+StdDailyHours,0
+MinDailyHours,0
+MaxDailyHours,0
+ValidDaysCount,0
+IncompletePunchCount,0
+LongDaysCount,0
+LongDaysRatio,0
+AverageArrivalTime,0
+AverageDepartureTime,0

@@ -1,0 +1,6 @@
+﻿fichier,definition,profils_uniques,doublons_excedentaires,lignes_participant_repetition
+general_data.csv,Toutes colonnes sauf identifiant (inclut la cible si présente),1498,2912,4382
+manager_survey_data.csv,Toutes colonnes sauf identifiant (inclut la cible si présente),8,4402,4410
+employee_survey_data.csv,Toutes colonnes sauf identifiant (inclut la cible si présente),95,4315,4399
+in_time.csv,Toutes colonnes sauf identifiant (inclut la cible si présente),4410,0,0
+out_time.csv,Toutes colonnes sauf identifiant (inclut la cible si présente),4410,0,0

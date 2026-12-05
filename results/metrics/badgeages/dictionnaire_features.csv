@@ -1,0 +1,12 @@
+﻿variable,definition,unite,denominateur_ou_population,role_et_limites
+AverageDailyHours,Moyenne des amplitudes valides,heures décimales de présence,Journées valides,Candidat initial ; corrélé à la médiane et aux moyennes horaires
+MedianDailyHours,Médiane des amplitudes valides,heures,Journées valides,Diagnostic robuste ; ne pas cumuler automatiquement avec la moyenne
+StdDailyHours,"Écart-type échantillon, ddof=1",heures,n−1 ; NA si moins de deux jours valides,Candidat de dispersion ; pas un diagnostic de comportement individuel
+MinDailyHours,Minimum valide,heures,Journées valides,Diagnostic ; sensible à la couverture et aux extrêmes
+MaxDailyHours,Maximum valide,heures,Journées valides,Diagnostic ; sensible à la couverture et aux extrêmes
+ValidDaysCount,Nombre de paires validées,journées salarié-date,Grille disponible,Qualité/couverture ; pas un nombre de jours contractuellement travaillés
+IncompletePunchCount,Nombre de dates avec exactement un événement renseigné,journées à paire incomplète,"Grille disponible, y compris clés non appariées",Qualité de collecte ; ne pas présenter comme faute ni classer une paire absente comme incomplète
+LongDaysCount,Nombre de durées valides strictement supérieures à 9 h,journées,Journées valides,Diagnostic ; redondant avec ratio × nombre de jours valides
+LongDaysRatio,LongDaysCount / ValidDaysCount,proportion 0 à 1,Journées valides ; NA si zéro,"Candidat descriptif ; seuil conventionnel, pas heures supplémentaires"
+AverageArrivalTime,Moyenne linéaire des heures d'arrivée sur paires valides,heures décimales depuis minuit,Même ensemble que AverageDailyHours,Diagnostic ; NA si étendue >12 h ; pas de fuseau connu
+AverageDepartureTime,Moyenne linéaire des heures de départ sur paires valides,heures décimales depuis minuit,Même ensemble que AverageDailyHours,Diagnostic ; redondance algébrique avec arrivée et durée moyenne

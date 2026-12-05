@@ -1,0 +1,21 @@
+{
+  "threshold_strict_hours": 9.0,
+  "missing_csv": "NA",
+  "columns": {
+    "employee_id": "string",
+    "AverageDailyHours": "Float64",
+    "MedianDailyHours": "Float64",
+    "StdDailyHours": "Float64",
+    "MinDailyHours": "Float64",
+    "MaxDailyHours": "Float64",
+    "ValidDaysCount": "Int64",
+    "IncompletePunchCount": "Int64",
+    "LongDaysCount": "Int64",
+    "LongDaysRatio": "Float64",
+    "AverageArrivalTime": "Float64",
+    "AverageDepartureTime": "Float64"
+  },
+  "time_features_unit": "heures décimales depuis minuit, moyennes sur paires valides uniquement",
+  "sample_std_ddof": 1,
+  "unknown_duration_zero_filled": false
+}

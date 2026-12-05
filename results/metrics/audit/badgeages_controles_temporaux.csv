@@ -1,0 +1,3 @@
+﻿fichier,dates,dates_entete_invalides,dates_entete_repetees,dates_non_2015,dates_weekend,colonnes_hors_ordre_chronologique,horodatages_invalides,formats_horodatages_non_conformes,dates_horodatage_differentes_colonne,journees_entierement_vides,salaries_sans_aucun_badgeage
+in_time.csv,261,0,0,0,0,False,0,0,0,12,0
+out_time.csv,261,0,0,0,0,False,0,0,0,12,0

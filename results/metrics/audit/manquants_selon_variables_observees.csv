@@ -1,0 +1,41 @@
+﻿variable_manquante,variable_observee,categorie,effectif,manquants,pourcentage_manquant
+NumCompaniesWorked,Department,Human Resources,189,1,0.5291005291005291
+NumCompaniesWorked,Department,Research & Development,2883,12,0.41623309053069724
+NumCompaniesWorked,Department,Sales,1338,6,0.4484304932735426
+NumCompaniesWorked,Gender,Female,1764,5,0.2834467120181406
+NumCompaniesWorked,Gender,Male,2646,14,0.5291005291005291
+NumCompaniesWorked,BusinessTravel,Non-Travel,450,1,0.2222222222222222
+NumCompaniesWorked,BusinessTravel,Travel_Frequently,831,4,0.48134777376654636
+NumCompaniesWorked,BusinessTravel,Travel_Rarely,3129,14,0.44742729306487694
+TotalWorkingYears,Department,Human Resources,189,1,0.5291005291005291
+TotalWorkingYears,Department,Research & Development,2883,6,0.20811654526534862
+TotalWorkingYears,Department,Sales,1338,2,0.14947683109118087
+TotalWorkingYears,Gender,Female,1764,3,0.17006802721088435
+TotalWorkingYears,Gender,Male,2646,6,0.22675736961451248
+TotalWorkingYears,BusinessTravel,Non-Travel,450,1,0.2222222222222222
+TotalWorkingYears,BusinessTravel,Travel_Frequently,831,2,0.24067388688327318
+TotalWorkingYears,BusinessTravel,Travel_Rarely,3129,6,0.19175455417066153
+EnvironmentSatisfaction,Department,Human Resources,189,0,0.0
+EnvironmentSatisfaction,Department,Research & Development,2883,18,0.6243496357960457
+EnvironmentSatisfaction,Department,Sales,1338,7,0.523168908819133
+EnvironmentSatisfaction,Gender,Female,1764,6,0.3401360544217687
+EnvironmentSatisfaction,Gender,Male,2646,19,0.7180650037792895
+EnvironmentSatisfaction,BusinessTravel,Non-Travel,450,1,0.2222222222222222
+EnvironmentSatisfaction,BusinessTravel,Travel_Frequently,831,4,0.48134777376654636
+EnvironmentSatisfaction,BusinessTravel,Travel_Rarely,3129,20,0.6391818472355385
+JobSatisfaction,Department,Human Resources,189,0,0.0
+JobSatisfaction,Department,Research & Development,2883,15,0.5202913631633715
+JobSatisfaction,Department,Sales,1338,5,0.37369207772795215
+JobSatisfaction,Gender,Female,1764,7,0.3968253968253968
+JobSatisfaction,Gender,Male,2646,13,0.4913076341647771
+JobSatisfaction,BusinessTravel,Non-Travel,450,2,0.4444444444444444
+JobSatisfaction,BusinessTravel,Travel_Frequently,831,4,0.48134777376654636
+JobSatisfaction,BusinessTravel,Travel_Rarely,3129,14,0.44742729306487694
+WorkLifeBalance,Department,Human Resources,189,1,0.5291005291005291
+WorkLifeBalance,Department,Research & Development,2883,26,0.9018383628165106
+WorkLifeBalance,Department,Sales,1338,11,0.8221225710014948
+WorkLifeBalance,Gender,Female,1764,14,0.7936507936507936
+WorkLifeBalance,Gender,Male,2646,24,0.9070294784580499
+WorkLifeBalance,BusinessTravel,Non-Travel,450,5,1.1111111111111112
+WorkLifeBalance,BusinessTravel,Travel_Frequently,831,8,0.9626955475330927
+WorkLifeBalance,BusinessTravel,Travel_Rarely,3129,25,0.7989773090444231

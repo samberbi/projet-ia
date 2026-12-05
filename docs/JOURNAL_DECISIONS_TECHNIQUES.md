@@ -57,3 +57,16 @@ L'avertissement pandas relatif à `dayofweek` a été traité en utilisant `day_
 | T032 | Comparaison stricte de la cohorte audité/nettoyé | L'audit actuel ne justifie aucun changement de valeur métier | 31 tests passent ; export bloqué si changement inattendu de cohorte |
 
 Les journaux par colonne comportent comptes et exemples réels. Les CSV de suppression et de cellules invalides sont vides de cas observés ; aucune action n'a été inventée. Les contrôles exécutés sont dans `verification_etape_04.json`.
+
+## Étape 5 — badgeages et publication demandée
+
+| ID | Décision | Justification | Contrôle |
+|---|---|---|---|
+| T033 | Melt sans supprimer les NA, clé employee_id + date | Conserver la grille et éviter des appariements entre dates différentes | 1 151 010 lignes par table, unicité et jointure un-à-un testées |
+| T034 | Jointure outer et flags de présence distincts de l'indicateur de clé | both ne garantit pas deux timestamps connus | Tests de clés décalées et événements manquants |
+| T035 | Durée connue uniquement sur paires valides, pas de zéro imputé | L'absence d'information n'est pas une durée nulle | Tests sans journée valide, événements incomplets et durées invalides |
+| T036 | Seuil descriptif >9 h, ratio sur jours valides | Convention explicite sans cible ni définition d'heures supplémentaires | Sensibilité 8/10 h, test du seuil strict |
+| T037 | Std ddof=1 ; moyenne d'horloge prudente | Moins de deux jours : std NA ; étendue >12 h : moyenne horaire non calculée | Cas manuel de deux jours et contrôle des plages réelles |
+| T038 | Postes de nuit signalés, sans correction automatique de 24 h | Convention de rattachement non fournie | Cas de nuit testé ; zéro observé |
+| T039 | Export de onze indicateurs, usage compact et diagnostics séparés | Redondances algébriques ; pas onze prédicteurs indépendants | Corrélations sans cible et dictionnaire des rôles |
+| T040 | Publication publique sur demande explicite | L'utilisateur demande création GitHub et push ; données sources complètes toujours exclues | Voir PUBLICATION_GITHUB.md ; pas de push forcé |

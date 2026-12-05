@@ -1,0 +1,11 @@
+﻿variable,atypiques_avant,atypiques_apres,q1,q3,borne_basse,borne_haute
+age,0,0,30.0,43.0,10.5,62.5
+distance_from_home,0,0,2.0,14.0,-16.0,32.0
+monthly_income,342,342,29110.0,83800.0,-52925.0,165835.0
+num_companies_worked,156,156,1.0,4.0,-3.5,8.5
+percent_salary_hike,0,0,12.0,18.0,3.0,27.0
+total_working_years,189,189,6.0,15.0,-7.5,28.5
+training_times_last_year,714,714,2.0,3.0,0.5,4.5
+years_at_company,312,312,3.0,9.0,-6.0,18.0
+years_since_last_promotion,321,321,0.0,3.0,-4.5,7.5
+years_with_current_manager,42,42,2.0,7.0,-5.5,14.5

@@ -1,0 +1,4 @@
+﻿fraction_test_illustrative,proportion_attendue_groupes_partages,groupes_partages_attendus,probabilite_voisin_apprentissage_pour_ligne_test,hypothese
+0.1,0.26999999999999996,396.9,0.9899999999999999,"Affectation indépendante de chaque ligne ; approximation d'un split à taille fixée, aucun split créé"
+0.2,0.47999999999999976,705.5999999999997,0.9599999999999996,"Affectation indépendante de chaque ligne ; approximation d'un split à taille fixée, aucun split créé"
+0.3,0.6299999999999999,926.0999999999999,0.91,"Affectation indépendante de chaque ligne ; approximation d'un split à taille fixée, aucun split créé"

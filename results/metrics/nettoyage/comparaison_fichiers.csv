@@ -1,0 +1,6 @@
+﻿fichier,lignes_avant,lignes_apres,colonnes_avant,colonnes_apres,salaries_avant,salaries_apres,manquants_avant,manquants_apres
+general_data.csv,4410,4410,24,24,4410,4410,28,28
+manager_survey_data.csv,4410,4410,3,3,4410,4410,0,0
+employee_survey_data.csv,4410,4410,4,4,4410,4410,83,83
+in_time.csv,4410,4410,262,262,4410,4410,109080,109080
+out_time.csv,4410,4410,262,262,4410,4410,109080,109080

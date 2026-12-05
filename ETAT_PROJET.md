@@ -1,10 +1,10 @@
 # État du projet — HumanForYou
 
-Dernière mise à jour : après le nettoyage structurel du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_04.json`.
+Dernière mise à jour : après le feature engineering du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_05.json`.
 
 ## Position actuelle
 
-Le cadrage, la collecte et l'environnement, l'audit et l'étape utilisateur 4 « Nettoyage structurel » sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. Attendre les instructions détaillées de l'utilisateur avant de poursuivre.
+Le cadrage, la collecte, l'environnement, l'audit, le nettoyage structurel et l'étape 5 de feature engineering des badgeages sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. L'utilisateur a aussi demandé la création et le push d'un dépôt GitHub public `projet-ia` sur son compte `samberbi` ; voir `docs/PUBLICATION_GITHUB.md` pour le périmètre.
 
 ## Réalisé
 
@@ -77,13 +77,26 @@ L'archive contient `in_time.csv` et `out_time.csv` : chacun a 261 colonnes de da
 - Journaux et contrôles complets : `results/metrics/nettoyage/`. Deux graphiques avant/après dans `results/figures/nettoyage/`, validés et examinés visuellement.
 - 31 tests réussis ; relecture des exports exactement identique en valeurs et types ; les six sources brutes inchangées. Preuve : `docs/verification_etape_04.json` (exécution observée 65,67 secondes sur ce PC).
 
-## Décisions encore ouvertes après nettoyage structurel
+## Étape 5 — feature engineering des badgeages terminé
+
+- Notebook `notebooks/03_Feature_Engineering_Badgeages.ipynb` exécuté : 7 cellules de code sans erreur dans un noyau neuf ; 45 tests réussis.
+- Fonctions `src/attendance_features.py`, tests `tests/test_attendance_features.py` et vérification `src/verify_attendance.py`.
+- Melt des deux tables en 1 151 010 lignes chacune, toutes les cellules NA conservées. Clé employee_id + date unique ; jointure externe un-à-un sur cette clé, pas sur le salarié seul.
+- 1 041 930 paires valides ; 109 080 paires sans événement, dont les douze dates entièrement vides déjà identifiées. Aucun événement incomplet, timestamp invalide, durée négative/nulle/>24 h ni poste de nuit observé.
+- Export `data/intermediate/employee_attendance_features.csv` : 4 410 lignes × 12 colonnes, une clé unique employee_id et les 11 indicateurs demandés. Schéma associé et manifeste `docs/attendance_features_manifest.json`.
+- Seuil strict de longue journée >9 h descriptif, fixé sans consulter la cible ; sensibilité aux seuils 8/10 h documentée. Dénominateur des ratios : journées valides seulement, NA si zéro.
+- Les heures moyennes sont en heures décimales depuis minuit sur les paires valides. Les cas de nuit potentiels seraient signalés sans correction automatique de 24 h et exclus jusqu'à clarification de la convention.
+- Variables redondantes documentées, IncompletePunchCount constante à zéro. Les onze colonnes sont un export de diagnostic, pas une sélection définitive ; point de départ compact proposé : AverageDailyHours, StdDailyHours, LongDaysRatio.
+- Rapport `docs/RAPPORT_BADGEAGES.md`, pédagogie `docs/ETAPE_05_PEDAGOGIE.md`, exemples réels et statistiques dans `results/metrics/badgeages/`, deux figures revues visuellement dans `results/figures/badgeages/`.
+- Originaux et données nettoyées inchangés ; aucune comparaison à Attrition ni modèle. L'apport des variables devra être testé plus tard avec/sans badgeages sous un protocole identique.
+
+## Décisions encore ouvertes après feature engineering
 
 Traitement final des répétitions ; construction des groupes ; règles de badgeage ; variables personnelles utilisées pour prédire ou auditer ; proportions des partitions ; validation ; métrique principale ; coûts métier des erreurs ; modèles et budgets d'optimisation. La date de soutenance et les éventuels formats imposés restent inconnus et ne bloquent pas le cadrage.
 
 ## Prochaine action
 
-S'arrêter après le nettoyage structurel documenté. Attendre les instructions de l'étape suivante, probablement le feature engineering des badgeages. Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement.
+Terminer la publication publique demandée, puis attendre les instructions de l'étape suivante (fusion des données). Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement sans ces instructions.
 
 ## Reprise par une nouvelle session
 

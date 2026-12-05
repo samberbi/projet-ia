@@ -47,3 +47,14 @@ Les taux de manque selon le genre et l'organisation servent uniquement au diagno
 | E020 | Valeurs financières et surveillance | Conserver les hauts salaires plausibles et ne pas remplir les badgeages | Valeurs renseignées et masques de manque identiques avant/après |
 | E021 | Validité de l'évaluation | Différer moyenne, médiane, mode, KNN et imputation prédictive aux plis d'apprentissage | Aucune statistique utilisée pour remplacer un NA, aucune cible imputée |
 | E022 | Protection des exports | Garder les cinq tables intermédiaires et journaux individuels locaux, ignorés par Git | Le notebook contient les exemples demandés ; revue nécessaire avant partage, aucun dépôt distant |
+
+## Étape 5 — badgeages et demande de publication
+
+| ID | Enjeu | Décision | Limite |
+|---|---|---|---|
+| E023 | Surveillance | Les mesures décrivent la présence et la qualité de collecte, pas le travail effectif ni la productivité | Pas de classement disciplinaire ni d'absence injustifiée inférée |
+| E024 | Biais de couverture | ValidDaysCount et IncompletePunchCount sont d'abord des contrôles de qualité | Le manque peut dépendre du poste, du calendrier ou de la collecte |
+| E025 | Non-invention | Durées et ratios sans jour valide restent inconnus ; pas d'ajout automatique de 24 h | Les postes de nuit exigeraient une convention confirmée |
+| E026 | Publication publique | L'utilisateur autorise explicitement le dépôt public et le push des travaux | Les sorties calculées et exemples sont inclus ; sources complètes et venv restent exclus ; périmètre documenté |
+
+Cette instruction de publication modifie le périmètre de partage précédemment local. Elle ne constitue pas une autorisation d'inventer une licence sur les sources ou une conclusion prédictive. La construction des variables n'interprète pas Attrition et ne change pas les originaux.

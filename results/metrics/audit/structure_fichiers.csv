@@ -1,0 +1,6 @@
+﻿fichier,lignes,colonnes,memoire_octets_deep_index_inclus,cellules_manquantes,lignes_avec_manquant,doublons_lignes_excedentaires,lignes_participant_doublon_complet
+general_data.csv,4410,24,2814624,28,28,0,0
+manager_survey_data.csv,4410,3,303315,0,0,0,0
+employee_survey_data.csv,4410,4,338595,83,83,0,0
+in_time.csv,4410,262,77192475,109080,4410,0,0
+out_time.csv,4410,262,77192475,109080,4410,0,0

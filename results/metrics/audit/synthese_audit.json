@@ -1,0 +1,200 @@
+{
+  "started_at_utc": "2026-12-05T13:21:02.991561+00:00",
+  "source_sha256": {
+    "employee_survey_data.csv": "977dd83c8c96d116d5e330015dd15f01e41659bf6f64ea4beb9e340bad303ccb",
+    "general_data.csv": "24cda1ad8364b860744bc87674bcd052fe3349a21aa2926a7232792f6688ea6e",
+    "in_out_time.zip": "0b43d8aa964b75a24794e51ef47dd6ba3eba443b11f1ae930471adb5287a76da",
+    "in_time.csv": "d14c8b33188a42aabb0355469df0a23b081a7043e7d4cec8b2d7d2157648c9d8",
+    "manager_survey_data.csv": "bcc7f475987560a3a2a756fc6460ee7e1f933467f74819267baf40bf44d5be38",
+    "out_time.csv": "7170702fa1583f93b476d975f3c22de0c87e79a928218eade14b984d0e134948"
+  },
+  "structure": [
+    {
+      "fichier": "general_data.csv",
+      "lignes": 4410,
+      "colonnes": 24,
+      "memoire_octets_deep_index_inclus": 2814624,
+      "cellules_manquantes": 28,
+      "lignes_avec_manquant": 28,
+      "doublons_lignes_excedentaires": 0,
+      "lignes_participant_doublon_complet": 0
+    },
+    {
+      "fichier": "manager_survey_data.csv",
+      "lignes": 4410,
+      "colonnes": 3,
+      "memoire_octets_deep_index_inclus": 303315,
+      "cellules_manquantes": 0,
+      "lignes_avec_manquant": 0,
+      "doublons_lignes_excedentaires": 0,
+      "lignes_participant_doublon_complet": 0
+    },
+    {
+      "fichier": "employee_survey_data.csv",
+      "lignes": 4410,
+      "colonnes": 4,
+      "memoire_octets_deep_index_inclus": 338595,
+      "cellules_manquantes": 83,
+      "lignes_avec_manquant": 83,
+      "doublons_lignes_excedentaires": 0,
+      "lignes_participant_doublon_complet": 0
+    },
+    {
+      "fichier": "in_time.csv",
+      "lignes": 4410,
+      "colonnes": 262,
+      "memoire_octets_deep_index_inclus": 77192475,
+      "cellules_manquantes": 109080,
+      "lignes_avec_manquant": 4410,
+      "doublons_lignes_excedentaires": 0,
+      "lignes_participant_doublon_complet": 0
+    },
+    {
+      "fichier": "out_time.csv",
+      "lignes": 4410,
+      "colonnes": 262,
+      "memoire_octets_deep_index_inclus": 77192475,
+      "cellules_manquantes": 109080,
+      "lignes_avec_manquant": 4410,
+      "doublons_lignes_excedentaires": 0,
+      "lignes_participant_doublon_complet": 0
+    }
+  ],
+  "dictionary_rows": 555,
+  "profiles": {
+    "merged_rows": 4410,
+    "merged_columns": 29,
+    "features_for_core": [
+      "Age",
+      "BusinessTravel",
+      "Department",
+      "DistanceFromHome",
+      "Education",
+      "EducationField",
+      "EmployeeCount",
+      "Gender",
+      "JobLevel",
+      "JobRole",
+      "MaritalStatus",
+      "MonthlyIncome",
+      "Over18",
+      "PercentSalaryHike",
+      "StandardHours",
+      "StockOptionLevel",
+      "TrainingTimesLastYear",
+      "YearsAtCompany",
+      "YearsSinceLastPromotion",
+      "YearsWithCurrManager",
+      "JobInvolvement",
+      "PerformanceRating"
+    ],
+    "excluded_incomplete_features": [
+      "NumCompaniesWorked",
+      "TotalWorkingYears",
+      "EnvironmentSatisfaction",
+      "JobSatisfaction",
+      "WorkLifeBalance"
+    ],
+    "core_groups": 1470,
+    "core_group_sizes": {
+      "3": 1470
+    },
+    "strict_feature_profiles": 1573,
+    "strict_feature_duplicate_excess": 2837,
+    "strict_feature_rows_in_repeated_profiles": 4306,
+    "core_groups_with_observed_feature_conflicts": 0,
+    "core_groups_with_missingness_differences": 102,
+    "core_groups_with_target_conflicts": 0,
+    "distinct_core_pairs_hamming_le_1": 0,
+    "groups_with_identical_entry_rows_hash_screen": 0,
+    "groups_with_identical_exit_rows_hash_screen": 0,
+    "groups_with_identical_missing_masks_hash_screen": 0,
+    "groups_with_identical_duration_rows_hash_screen": 0,
+    "badge_hash_note": "Empreintes pandas pour diagnostic ; pas une preuve cryptographique d'identité"
+  },
+  "missing_hr": {
+    "cells": 111,
+    "employees": 110,
+    "employees_with_multiple_missing": 1,
+    "columns": {
+      "NumCompaniesWorked": 19,
+      "TotalWorkingYears": 9,
+      "EnvironmentSatisfaction": 25,
+      "JobSatisfaction": 20,
+      "WorkLifeBalance": 38
+    },
+    "mechanism": "MCAR/MAR/MNAR non identifiables avec certitude à partir de ces seuls fichiers"
+  },
+  "time": {
+    "dates": 261,
+    "dates_start": "2015-01-01",
+    "dates_end": "2015-12-31",
+    "missing_weekday_columns": [],
+    "weekend_dates": 0,
+    "all_empty_dates": [
+      "2015-01-01",
+      "2015-01-14",
+      "2015-01-26",
+      "2015-03-05",
+      "2015-05-01",
+      "2015-07-17",
+      "2015-09-17",
+      "2015-10-02",
+      "2015-11-09",
+      "2015-11-10",
+      "2015-11-11",
+      "2015-12-25"
+    ],
+    "cells_per_file_excluding_id": 1151010,
+    "missing_per_file": 109080,
+    "missing_percentage_per_file": 9.476894205958246,
+    "missing_pairs_calendar_empty_dates": 52920,
+    "missing_pairs_other_dates": 56160,
+    "entry_without_exit": 0,
+    "exit_without_entry": 0,
+    "unparseable_timestamps": 0,
+    "nonconforming_timestamp_format": 0,
+    "timestamp_date_mismatch": 0,
+    "negative_durations": 0,
+    "zero_durations": 0,
+    "over24_durations": 0,
+    "overlaps_previous_valid_day": 0,
+    "valid_pairs": 1041930,
+    "duration_hours_describe": {
+      "count": 1041930.0,
+      "mean": 7.708606535734433,
+      "std": 1.3761317793814807,
+      "min": 4.726944444444444,
+      "25%": 6.662222222222222,
+      "50%": 7.420277777777778,
+      "75%": 8.3975,
+      "max": 12.088611111111112
+    },
+    "duration_iqr": {
+      "n": 1041930,
+      "q1": 6.662222222222222,
+      "mediane": 7.420277777777778,
+      "q3": 8.3975,
+      "iqr": 1.735277777777779,
+      "borne_basse": 4.059305555555554,
+      "borne_haute": 11.00041666666667,
+      "atypiques": 13334
+    },
+    "entry_exit_missing_masks_identical": true
+  },
+  "stage_times_seconds": {
+    "structure": 18.33,
+    "identifiants_profils": 12.11,
+    "manquants": 3.91,
+    "regles_metier": 0.08,
+    "iqr": 1.48,
+    "badgeages": 10.38
+  },
+  "duration_seconds": 46.29,
+  "raw_files_unchanged": true,
+  "finished_at_utc": "2026-12-05T13:21:50.656471+00:00",
+  "target": {
+    "No": 3699,
+    "Yes": 711
+  }
+}

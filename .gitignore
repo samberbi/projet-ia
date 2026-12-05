@@ -12,14 +12,23 @@ data/raw/*
 !data/raw/.gitkeep
 data/intermediate/*
 !data/intermediate/.gitkeep
+!data/intermediate/employee_attendance_features.csv
+!data/intermediate/employee_attendance_features.schema.json
 data/processed/*
 !data/processed/.gitkeep
 models/*
 !models/.gitkeep
 results/figures/*
 !results/figures/.gitkeep
+!results/figures/audit/
+!results/figures/nettoyage/
+!results/figures/badgeages/
 results/metrics/*
 !results/metrics/.gitkeep
+!results/metrics/audit/
+!results/metrics/nettoyage/
+!results/metrics/badgeages/
+!results/metrics/tests_etape_*.xml
 
 # Secrets et fichiers locaux
 .env

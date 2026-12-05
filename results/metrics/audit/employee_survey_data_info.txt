@@ -1,0 +1,11 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 4410 entries, 0 to 4409
+Data columns (total 4 columns):
+ #   Column                   Non-Null Count  Dtype  
+---  ------                   --------------  -----  
+ 0   EmployeeID               4410 non-null   string 
+ 1   EnvironmentSatisfaction  4385 non-null   float64
+ 2   JobSatisfaction          4390 non-null   float64
+ 3   WorkLifeBalance          4372 non-null   float64
+dtypes: float64(3), string(1)
+memory usage: 330.7 KB

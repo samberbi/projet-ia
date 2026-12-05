@@ -1,0 +1,11 @@
+﻿fichier,variable,n,q1,mediane,q3,iqr,borne_basse,borne_haute,atypiques
+general_data.csv,Age,4410,30.0,36.0,43.0,13.0,10.5,62.5,0
+general_data.csv,DistanceFromHome,4410,2.0,7.0,14.0,12.0,-16.0,32.0,0
+general_data.csv,MonthlyIncome,4410,29110.0,49190.0,83800.0,54690.0,-52925.0,165835.0,342
+general_data.csv,NumCompaniesWorked,4391,1.0,2.0,4.0,3.0,-3.5,8.5,156
+general_data.csv,PercentSalaryHike,4410,12.0,14.0,18.0,6.0,3.0,27.0,0
+general_data.csv,TotalWorkingYears,4401,6.0,10.0,15.0,9.0,-7.5,28.5,189
+general_data.csv,TrainingTimesLastYear,4410,2.0,3.0,3.0,1.0,0.5,4.5,714
+general_data.csv,YearsAtCompany,4410,3.0,5.0,9.0,6.0,-6.0,18.0,312
+general_data.csv,YearsSinceLastPromotion,4410,0.0,1.0,3.0,3.0,-4.5,7.5,321
+general_data.csv,YearsWithCurrManager,4410,2.0,3.0,7.0,5.0,-5.5,14.5,42

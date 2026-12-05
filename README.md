@@ -1,6 +1,6 @@
 # HumanForYou — Projet CESI Intelligence artificielle et Machine Learning
 
-Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : nettoyage structurel terminé, sans imputation statistique. Aucun modèle n'est entraîné.** Les originaux sont intacts ; les versions harmonisées sont dans `data/intermediate/`.
+Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : feature engineering des badgeages terminé, sans imputation statistique ni modèle entraîné.** Les sources sont intactes ; les versions harmonisées et les indicateurs annuels sont dans `data/intermediate/`.
 
 ## Démarrage sur ce PC Windows
 
@@ -101,7 +101,7 @@ HumanForYou/
 └── PLAN_PROJET.md
 ```
 
-Les dossiers réservés contiennent un `.gitkeep` pour conserver l'arborescence dans Git. Les données, modèles, sorties et le venv sont ignorés. Le dépôt est local ; aucun service distant n'est configuré et aucune publication n'est réalisée.
+Les dossiers réservés contiennent un `.gitkeep` pour conserver l'arborescence dans Git. Sur demande de l'utilisateur, la publication GitHub inclut le code, les notebooks exécutés, les documents, les résultats calculés, les figures et `employee_attendance_features.csv` avec son schéma. Les sources brutes, les cinq tables nettoyées complètes, modèles et venv restent ignorés ; leur collecte et leur reconstruction sont décrites ici. Voir `docs/PUBLICATION_GITHUB.md`.
 
 Pour suivre les étapes suivantes depuis la racine :
 
@@ -116,6 +116,22 @@ git commit -m "Decrire ici l'etape realisee"
 `status` liste les changements, `diff` montre leur contenu et `commit` enregistre localement une version des fichiers ajoutés. Examiner les changements avant chaque enregistrement et ne pas utiliser `git add -f` pour forcer l'ajout des données ignorées. Le dépôt contient un premier enregistrement de la collecte et de l'environnement.
 
 ## Suivi et pédagogie
+
+Le dernier notebook est `notebooks/03_Feature_Engineering_Badgeages.ipynb` :
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/03_Feature_Engineering_Badgeages.ipynb
+```
+
+Sélectionner **Python (HumanForYou)**. Le rapport qualité est `docs/RAPPORT_BADGEAGES.md`, les explications `docs/ETAPE_05_PEDAGOGIE.md`. L'export `data/intermediate/employee_attendance_features.csv` contient une ligne par salarié et les onze indicateurs demandés. Les types et le seuil de longue journée sont décrits par le schéma associé. Le rapprochement des journées utilise employee_id + date, une jointure externe et des contrôles d'unicité ; aucune durée inconnue n'est remplacée par zéro.
+
+```powershell
+.\.venv\Scripts\python.exe src/verify_attendance.py
+```
+
+Cette commande réexécute le notebook et les tests. La vérification datée est `docs/verification_etape_05.json`. Les statistiques, exemples réels et diagnostics de redondance sont dans `results/metrics/badgeages/` ; les figures dans `results/figures/badgeages/`. Les conclusions sur Attrition et les comparaisons de modèles avec/sans ces variables sont différées.
+
+Après un clone GitHub, la table des indicateurs et les résultats sont consultables directement. Pour **recalculer** les notebooks, il faut récupérer les quatre fichiers CESI comme décrit plus haut, créer le venv, réenregistrer le kernel, importer les sources, puis exécuter collecte/audit/nettoyage/feature engineering dans l'ordre. Un clone ne contient pas les originaux ni le venv ; il ne faut pas remplacer les sources CESI par une autre version sans le déclarer.
 
 Le dernier notebook est `notebooks/02_Nettoyage_Donnees.ipynb`, avec le kernel **Python (HumanForYou)** :
 
@@ -145,7 +161,7 @@ Pour réexécuter l'audit depuis un noyau neuf et tous les contrôles :
 .\.venv\Scripts\python.exe src/verify_audit.py
 ```
 
-Le résultat daté est enregistré dans `docs/verification_etape_03.json`. Le notebook contient les premières observations et des résumés : ces sorties peuvent contenir des extraits de données, même si les CSV bruts et les exports par salarié sont ignorés par Git. Le dépôt reste local ; revoir ces extraits avant tout partage futur.
+Le résultat daté est enregistré dans `docs/verification_etape_03.json`. Les notebooks et les résultats versionnés contiennent des extraits des données générées : leur publication est maintenant demandée explicitement par l'utilisateur. Les CSV sources complets et le venv restent exclus. Le périmètre de publication figure dans `docs/PUBLICATION_GITHUB.md`.
 
 Lire `ETAT_PROJET.md` puis `PLAN_PROJET.md` pour reprendre le travail. La documentation détaillée de cette étape est dans `docs/ETAPE_02_COLLECTE_ENVIRONNEMENT.md`. Les journaux de décisions, la bibliographie et le cadrage sont dans `docs/`. Les documents situés un niveau au-dessus de `HumanForYou` sont les documents de cadrage initiaux ; le suivi actuel est désormais dans ce dossier autonome.
 

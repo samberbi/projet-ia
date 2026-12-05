@@ -1,0 +1,31 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 4410 entries, 0 to 4409
+Data columns (total 24 columns):
+ #   Column                   Non-Null Count  Dtype  
+---  ------                   --------------  -----  
+ 0   Age                      4410 non-null   int64  
+ 1   Attrition                4410 non-null   str    
+ 2   BusinessTravel           4410 non-null   str    
+ 3   Department               4410 non-null   str    
+ 4   DistanceFromHome         4410 non-null   int64  
+ 5   Education                4410 non-null   int64  
+ 6   EducationField           4410 non-null   str    
+ 7   EmployeeCount            4410 non-null   int64  
+ 8   EmployeeID               4410 non-null   string 
+ 9   Gender                   4410 non-null   str    
+ 10  JobLevel                 4410 non-null   int64  
+ 11  JobRole                  4410 non-null   str    
+ 12  MaritalStatus            4410 non-null   str    
+ 13  MonthlyIncome            4410 non-null   int64  
+ 14  NumCompaniesWorked       4391 non-null   float64
+ 15  Over18                   4410 non-null   str    
+ 16  PercentSalaryHike        4410 non-null   int64  
+ 17  StandardHours            4410 non-null   int64  
+ 18  StockOptionLevel         4410 non-null   int64  
+ 19  TotalWorkingYears        4401 non-null   float64
+ 20  TrainingTimesLastYear    4410 non-null   int64  
+ 21  YearsAtCompany           4410 non-null   int64  
+ 22  YearsSinceLastPromotion  4410 non-null   int64  
+ 23  YearsWithCurrManager     4410 non-null   int64  
+dtypes: float64(2), int64(13), str(8), string(1)
+memory usage: 2.7 MB
