@@ -47,3 +47,9 @@ Onze indicateurs de présence calculés sans interpréter la cible. Seuil >9 h f
 Versions A/B préparées avec 27/38 caractéristiques, y et clés séparés. Split commun 80/20 par groupes stratifiés, graine 42 : 3 528 salariés / 1 176 groupes en développement, 882 / 294 au test. Affectations enregistrées localement et verrouillées ; pas de recherche de graines ou de score comparatif. Les taux de cible affichés sont des contrôles de stratification, pas des performances.
 
 Aucun modèle, imputeur, scaler ou sélection de variables appris. Les prochaines expériences utiliseront exclusivement load_development() et une validation croisée respectant les groupes ; le test attendra l'évaluation finale d'une procédure figée. Les analyses globales antérieures restent une limite déclarée.
+
+## Étape utilisateur 7 — hypothèses exploratoires, aucune expérience ML
+
+EDA sur développement seulement. Les écarts d’ancienneté, satisfaction, déplacements et présence sont descriptifs. Les fortes corrélations et identités de badgeage motivent des variantes compactes à comparer, sans suppression définitive. Le faible écart marginal de StdDailyHours ne démontre pas son inutilité prédictive.
+
+Quatorze tests catégoriels admissibles sont groupés et corrigés par Holm ; aucun score prédictif ni choix automatique. Le statut matrimonial associé n’est pas pour autant éthiquement admissible. Les prochains pipelines devront être appris dans chaque pli groupé ; A/B utiliseront les mêmes plis. Aucun modèle, imputeur, scaler, hyperparamètre ou seuil choisi ou ajusté. Test non lu pour l’analyse.

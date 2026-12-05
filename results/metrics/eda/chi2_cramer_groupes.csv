@@ -1,0 +1,16 @@
+﻿variable,groupes_utilises,groupes_exclus_manquants_ou_divergents,chi2,ddl,attendu_min,p_brut,V_Cramer,test_realise,raison,p_Holm,seuil_exploratoire_alpha,sous_alpha_apres_Holm
+business_travel,1176,0,17.9544384717965,2.0,19.549319727891156,0.0001262534408530957,0.12356123847262207,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",0.001641294731090244,0.05,True
+department,1176,0,8.618990289079163,2.0,8.401360544217686,0.013440333307363985,0.08561000744695281,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",0.12096299976627586,0.05,False
+education,1176,0,0.7739952539453864,4.0,6.139455782312925,0.9418999723132357,0.02565461419599594,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+education_field,1176,0,NA,NA,3.392857142857143,NA,NA,False,Effectif attendu <5 : chi-deux asymptotique et V non rapportés,NA,0.05,False
+gender,1176,0,0.6480440475678845,1.0,74.96598639455782,0.4208128527602074,0.023474621691906623,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+job_level,1176,0,1.0092104464452059,4.0,9.209183673469388,0.9083961839727264,0.029294575408047138,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+job_role,1176,0,9.932403554305562,8.0,7.108843537414966,0.2698024090339797,0.09190169416129179,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+marital_status,1176,0,35.182427751325335,2.0,41.03741496598639,2.2920964251783335e-08,0.17296540232308555,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",3.2089349952496667e-07,0.05,True
+stock_option_level,1176,0,1.161948439812207,3.0,11.14795918367347,0.7621443540349493,0.031433284817182806,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+job_involvement,1176,0,2.226869068967141,3.0,10.34013605442177,0.5266754112839973,0.04351547020406538,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+performance_rating,1176,0,1.4580354025897408,1.0,31.343537414965986,0.2272429675739896,0.03521116332372908,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False
+environment_satisfaction,1158,18,18.8838035921973,3.0,34.90500863557858,0.00028894734474205544,0.12769987074418113,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",0.0034673681369046653,0.05,True
+job_satisfaction,1164,12,12.672466891242657,3.0,35.23453608247423,0.005401212081454929,0.10434078324154619,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",0.054012120814549286,0.05,False
+work_life_balance,1146,30,13.011334368228642,3.0,10.280104712041885,0.00461215822009216,0.1065537184296929,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",0.05073374042101376,0.05,False
+training_times_last_year,1176,0,5.5535412824721755,6.0,6.947278911564626,0.47500928017529087,0.06871971369062328,True,"Attendus >=5 ; indépendance entre groupes supposée, non démontrée ; exploratoire",1.0,0.05,False

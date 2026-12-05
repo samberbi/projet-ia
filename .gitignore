@@ -23,11 +23,13 @@ results/figures/*
 !results/figures/audit/
 !results/figures/nettoyage/
 !results/figures/badgeages/
+!results/figures/eda/
 results/metrics/*
 !results/metrics/.gitkeep
 !results/metrics/audit/
 !results/metrics/nettoyage/
 !results/metrics/badgeages/
+!results/metrics/eda/
 !results/metrics/tests_etape_*.xml
 
 # Secrets et fichiers locaux

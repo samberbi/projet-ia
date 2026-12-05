@@ -32,3 +32,7 @@ Les 45 tests et l'exécution du notebook sont consignés dans `verification_etap
 Le nouveau code, notebook et les rapports de fusion peuvent rejoindre le dépôt. Le consolidé `data/processed/humanforyou_merged.csv`, les matrices X/y, les identifiants/groupes et le manifeste/affectations de séparation restent locaux et ignorés par Git. Les contrôles individuels de `results/metrics/fusion/` restent aussi exclus. Les résumés publiables indiquent seulement les dimensions et comptes de stratification ; les exemples de valeurs du notebook concernent le développement.
 
 La réservation du test s'applique prospectivement : aucune mise à jour publique des nouvelles affectations ni analyse de valeurs du test. Les sorties historiques déjà publiées lors des audits ne sont pas présentées comme n'ayant jamais exposé le jeu globalement.
+
+## Mise à jour de périmètre — étape 7
+
+Notebook exécuté, code, tests, documentation, figures et tableaux EDA de développement ajoutés au suivi public autorisé. Les sorties ne contiennent ni identifiants de test ni affectations. Les partitions et données complètes restent ignorées par Git, ainsi que les planches de revue locales. Aucun nouveau résultat analytique du test n’est publié.

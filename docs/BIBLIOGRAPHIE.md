@@ -100,3 +100,16 @@ Les liens directs essayés vers deux variantes de page d'agrégation pandas n'é
 | S020 | scikit-learn, [validation pour données groupées](https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-iterators-for-grouped-data) | Nécessité de séparer les groupes entre entraînement et évaluation | Adaptation au jeu actuel par groupes de même taille et cible cohérente ; futures validations croisées aussi groupées |
 
 La stratégie concrète est justifiée par les 1 470 groupes de trois réellement vérifiés, pas reprise aveuglément d'un exemple externe. Aucun papier n'est invoqué pour prétendre à une indépendance totale ou à une validation externe du jeu généré.
+
+## Étape 7 — références primaires consultées le 5 décembre 2026
+
+| ID | Source | Apport | Limites |
+|---|---|---|---|
+| S021 | SciPy, [chi2_contingency](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html) | Attendus, degrés de liberté et hypothèses du chi-deux | Tous les attendus ≥5 ; groupes cohérents, indépendance résiduelle supposée |
+| S022 | SciPy, [association](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.contingency.association.html) | Sens et normalisation du V de Cramér | Formule locale vérifiée sur une contingence connue ; mesure non causale et sans signe |
+| S023 | pandas, [DataFrame.corr](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html) | Pearson/Spearman et observations connues par paire | Effectifs exportés ; aucune p-value naïve sur copies répétées |
+| S024 | NIST, [Skewness and Kurtosis](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm) | Lecture et limites de l’asymétrie | Fisher ajusté calculé par pandas ; pas de diagnostic automatique de normalité |
+| S025 | Projet R, [p.adjust](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/p.adjust.html) | Holm et comparaisons multiples | Algorithme Python local testé à la main ; R non installé, papier original non revendiqué comme lu |
+| S026 | Seaborn, [pairplot](https://seaborn.pydata.org/generated/seaborn.pairplot.html) | Relations par paires et hue | Trois variables ciblées ; pas de preuve causale |
+
+Le workshop officiel n’a pas été fourni ou retrouvé. Le notebook 05 est créé selon les notions demandées, sans revendiquer une consultation du support CESI. Les unités et ambiguïtés restent celles du dictionnaire et du sujet transmis.

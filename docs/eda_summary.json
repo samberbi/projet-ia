@@ -1,0 +1,88 @@
+{
+  "created_at_utc": "2026-12-05T14:55:53.592807+00:00",
+  "scope": "development_only",
+  "employees": 3528,
+  "groups": 1176,
+  "features": 38,
+  "test_data_read_for_analysis": false,
+  "statistical_imputation": false,
+  "model_trained": false,
+  "workshop_reference": "Support WS_Exploratory_Data_Analysis_Etudiant.ipynb non fourni ; notions demandées reprises dans le notebook créé",
+  "target_development": [
+    {
+      "attrition": 0,
+      "libelle": "Restants",
+      "salaries": 2958,
+      "groupes": 986,
+      "proportion": 0.8384353741496599,
+      "pourcentage": 83.84353741496598
+    },
+    {
+      "attrition": 1,
+      "libelle": "Partants",
+      "salaries": 570,
+      "groupes": 190,
+      "proportion": 0.16156462585034015,
+      "pourcentage": 16.156462585034014
+    }
+  ],
+  "categorical_tests": {
+    "candidates": 15,
+    "executed": 14,
+    "not_executed": 1,
+    "under_005_after_Holm": 3,
+    "unit": "groupe complet et cohérent, pas ligne salariée répétée"
+  },
+  "constants": [
+    "employee_count",
+    "over_18",
+    "standard_hours",
+    "IncompletePunchCount"
+  ],
+  "quantitative_variables": [
+    "age",
+    "distance_from_home",
+    "monthly_income",
+    "num_companies_worked",
+    "percent_salary_hike",
+    "standard_hours",
+    "total_working_years",
+    "training_times_last_year",
+    "years_at_company",
+    "years_since_last_promotion",
+    "years_with_current_manager",
+    "AverageDailyHours",
+    "MedianDailyHours",
+    "StdDailyHours",
+    "MinDailyHours",
+    "MaxDailyHours",
+    "ValidDaysCount",
+    "IncompletePunchCount",
+    "LongDaysCount",
+    "LongDaysRatio",
+    "AverageArrivalTime",
+    "AverageDepartureTime"
+  ],
+  "categorical_variables": [
+    "business_travel",
+    "department",
+    "education",
+    "education_field",
+    "employee_count",
+    "gender",
+    "job_level",
+    "job_role",
+    "marital_status",
+    "over_18",
+    "stock_option_level",
+    "job_involvement",
+    "performance_rating",
+    "environment_satisfaction",
+    "job_satisfaction",
+    "work_life_balance"
+  ],
+  "figures": 57,
+  "descriptive_unit": "salarié, avec dépendance des copies déclarée",
+  "inferential_unit": "un groupe complet/cohérent par variable catégorielle ; indépendance résiduelle supposée",
+  "all_figures_have_five_comments": true
+}

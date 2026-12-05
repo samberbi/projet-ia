@@ -86,3 +86,18 @@ Les journaux par colonne comportent comptes et exemples réels. Les CSV de suppr
 | T049 | Conserver partitions et contrôles individuels locaux | Nouvelle consigne de réservation du test | data/processed et results/metrics/fusion non ajoutés à Git |
 
 Une première erreur d'accès à une colonne d'agrégat `nunique` a été corrigée par l'accès explicite `labels['nunique']`, avant tout premier tirage. Les 58 tests et la réexécution du notebook sont consignés dans `verification_etape_06.json`.
+
+## Étape utilisateur 7 — EDA de développement
+
+| ID | Décision | Justification | Contrôle |
+|---|---|---|---|
+| T050 | Charger seulement load_development | Test réservé | Barrière read_csv pendant sept cellules ; empreintes traitées inchangées |
+| T051 | Décrire 38 variables, constantes en tableau | Couverture sans figures inutiles | 57 figures, cinq commentaires chacune |
+| T052 | Distinguer quantités et scores ordinaux | Éviter des intervalles métriques supposés | Fréquences, Spearman ; variance quantitative ddof=1 |
+| T053 | Chi-deux par groupe complet/cohérent, attendus ≥5 | Ne pas tripler la preuve par les copies | 14 admissibles sur 15 ; test d’invariance aux copies |
+| T054 | Holm sur les tests admissibles | Comparaisons multiples | Calcul manuel testé ; aucun filtre de variables |
+| T055 | Matrices complètes, figures ciblées, analyses conditionnelles | Redondance et confusion | Identités badgeages et tableaux par strate exportés |
+| T056 | Flottant avant 100×départs/n | Corriger les débordements Int8 multivariés | Tous les taux recalculés depuis les effectifs, bornés [0,100] |
+| T057 | Tests EDA ciblés et noyau neuf | Éviter de relancer les audits globaux | 11 tests, 57 PNG valides, paragraphes Markdown vérifiés |
+
+Aucune dépendance ajoutée. Le notebook applique les notions demandées sans prétendre avoir consulté le workshop absent. Erreurs de heatmap nullable, taux Int8 et séparateurs Markdown corrigées avant livraison et documentées dans la pédagogie.

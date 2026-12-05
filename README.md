@@ -197,3 +197,15 @@ Le résultat daté est enregistré dans `docs/verification_etape_03.json`. Les n
 Lire `ETAT_PROJET.md` puis `PLAN_PROJET.md` pour reprendre le travail. La documentation détaillée de cette étape est dans `docs/ETAPE_02_COLLECTE_ENVIRONNEMENT.md`. Les journaux de décisions, la bibliographie et le cadrage sont dans `docs/`. Les documents situés un niveau au-dessus de `HumanForYou` sont les documents de cadrage initiaux ; le suivi actuel est désormais dans ce dossier autonome.
 
 Le notebook principal final `HumanForYou_Final.ipynb` sera consolidé plus tard. Il n'est pas créé prématurément à cette étape.
+
+## EDA de développement — étape 7 terminée
+
+Notebook actuel : `notebooks/05_EDA_HumanForYou.ipynb`. Sélectionner **Python (HumanForYou)** puis tout exécuter dans l’ordre.
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/05_EDA_HumanForYou.ipynb
+# Vérification automatisée et tests EDA :
+.\.venv\Scripts\python.exe src/verify_eda.py
+```
+
+Rapport : `docs/RAPPORT_EDA.md` ; explications : `docs/ETAPE_07_PEDAGOGIE.md`. Les 57 figures sont dans `results/figures/eda/`, les tableaux dans `results/metrics/eda/`. Les partitions locales doivent exister après les étapes précédentes ; elles ne figurent pas dans un clone public. Aucun prétraitement appris ni modèle. Ne pas charger le consolidé ou le test pour cette EDA.

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-05T14:56:12.270749+00:00",
+  "status": "passed",
+  "fresh_kernel": true,
+  "code_cells_executed": 7,
+  "read_barrier_active_during_execution": true,
+  "test_raw_intermediate_and_consolidated_read_as_csv": false,
+  "processed_files_including_holdout_unchanged": true,
+  "test_values_used_for_analysis": false,
+  "pytest_exit_code": 0,
+  "pytest_output": "...........                                                              [100%]\n11 passed in 3.46s",
+  "figures_validated": 57,
+  "all_figures_five_comments": true,
+  "scope": "development_only",
+  "statistical_imputation": false,
+  "final_feature_selection": false,
+  "model_trained": false,
+  "duration_seconds": 21.06
+}

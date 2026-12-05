@@ -71,3 +71,16 @@ Cette instruction de publication modifie le périmètre de partage précédemmen
 | E032 | Groupes et variables personnelles | Signatures sans cible ; variables personnelles non validées d'office comme prédicteurs | Leur inclusion finale sera justifiée sur développement avec évaluation éthique |
 
 Le partage public du code et des rapports ne s'étend pas aux nouvelles partitions ni aux identifiants de test. Les seuls exemples individuels du notebook de fusion appartiennent au développement. Aucune conclusion causale ni discrimination de salarié n'est produite.
+
+## Étape utilisateur 7 — interprétation de l’EDA
+
+| ID | Enjeu | Décision | Limite |
+|---|---|---|---|
+| E033 | Test réservé | Aucune valeur de test utilisée dans l’EDA | Audits historiques globaux déclarés |
+| E034 | Copies synthétiques | Tests par groupe cohérent | Indépendance entre groupes supposée |
+| E035 | Variables personnelles | Âge, genre et statut matrimonial décrits sans légitimer leur scoring | Significativité ne vaut pas justification éthique |
+| E036 | Badgeage | Présence sans assimilation à productivité ou travail effectif | Aucune action punitive ni score individuel |
+| E037 | Interprétation | Distinguer association, significativité, importance et causalité | Pas de sélection définitive ni de conclusion causale |
+| E038 | Publication | Exports EDA du développement dans le périmètre autorisé | Partitions et données complètes toujours locales |
+
+Les groupes avec NA sont exclus des seuls tests correspondants sans imputation. Une sélection informative des répondants reste possible. Les constats ne justifient aucune intervention individuelle.

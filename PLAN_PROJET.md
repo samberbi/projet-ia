@@ -1,8 +1,8 @@
 # Plan de réalisation — HumanForYou
 
-Mis à jour après la fusion et le split figé ; horodatage exact dans `docs/verification_etape_06.json`.
+Mis à jour après l’EDA ; horodatage dans `docs/verification_etape_07.json`.
 
-Le cadrage et les étapes utilisateur 2 à 6 sont réalisés, y compris la séparation par groupes demandée avec la fusion. Chaque étape met à jour `ETAT_PROJET.md` et les journaux concernés. Les prochaines analyses utilisent exclusivement le développement ; aucun calendrier n'est inventé en l'absence de date de soutenance.
+Le cadrage et les étapes utilisateur 2 à 7 sont réalisés, y compris la séparation par groupes demandée avec la fusion. Chaque étape met à jour `ETAT_PROJET.md` et les journaux concernés. Les prochaines analyses utilisent exclusivement le développement ; aucun calendrier n'est inventé en l'absence de date de soutenance.
 
 | Étape | Travaux prévus | Critère de fin | Statut |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Le cadrage et les étapes utilisateur 2 à 6 sont réalisés, y compris la sépa
 | 5. Variables de badgeage | Apparier entrées/sorties, vérifier dates et durées, agréger par salarié | Calculs vérifiés sur des cas représentatifs ; unités et limites documentées | Réalisé : table 4 410 × 12, notebook exécuté, 45 tests ; aucune conclusion sur Attrition |
 | 6. Fusion | Joindre les tables par identifiant et auditer les cardinalités | Une ligne par identifiant retenu ; pertes et doublons expliqués | Réalisé : 4 410 × 40, trois LEFT JOIN un-à-un sans perte ni multiplication, 58 tests réussis |
 | 7. Développement et test | Définir les groupes sans la cible ; réserver le test ; fixer la validation | Groupes disjoints et protocole enregistré avant entraînement | Split final figé dans l'étape utilisateur 6 : 3 528/882 salariés, 1 176/294 groupes, graine 42 ; validation croisée de développement à préciser |
-| 8. EDA | Étudier distributions et associations sur le développement ; préparer les hypothèses | Graphiques commentés, effectifs et limites visibles | À faire ; exploration globale antérieure déclarée |
+| 8. EDA | Étudier distributions et associations sur le développement ; préparer les hypothèses | Graphiques commentés, effectifs et limites visibles | Réalisé : 38 variables, 57 figures commentées, tests groupés/Holm, 11 tests ; développement seul, exposition historique déclarée |
 | 9. Prétraitement | Construire les pipelines et choisir l'imputation et l'encodage | Ajustement réservé à l'apprentissage, y compris dans chaque pli | À faire |
 | 10. Modèles initiaux | Référence naïve, modèle interprétable et modèles complémentaires justifiés | Comparaisons sous un protocole commun | En attente d'instructions |
 | 11. Évaluation | Analyser erreurs, métriques, seuils et variabilité sur le développement | Compromis métier explicite, résultats vérifiables | À faire |

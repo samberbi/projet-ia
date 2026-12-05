@@ -1,0 +1,3 @@
+﻿identite,erreur_max_absolue
+AverageDailyHours = AverageDepartureTime - AverageArrivalTime,5.329070518200751e-15
+LongDaysCount = LongDaysRatio * ValidDaysCount,1.4210854715202004e-14

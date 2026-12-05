@@ -1,10 +1,10 @@
 # État du projet — HumanForYou
 
-Dernière mise à jour : après la fusion et la séparation du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_06.json`.
+Dernière mise à jour : après l’EDA du 5 décembre 2026 ; horodatage UTC dans `docs/verification_etape_07.json`.
 
 ## Position actuelle
 
-Les étapes jusqu'à l'étape utilisateur 6 (fusion et réservation du test) sont réalisées. Le projet autonome se trouve dans `HumanForYou/`. Le dataset est consolidé et le split par groupes est figé ; aucun prétraitement statistique ni modèle n'a été ajusté. Le dépôt public est https://github.com/samberbi/projet-ia ; les données traitées, affectations et fichiers du test final restent locaux et exclus de Git.
+Les étapes jusqu’à l’étape utilisateur 7 (EDA de développement) sont réalisées. Le projet autonome se trouve dans `HumanForYou/`. Le dataset est consolidé et le split par groupes est figé ; aucun prétraitement statistique ni modèle n'a été ajusté. Le dépôt public est https://github.com/samberbi/projet-ia ; les données traitées, affectations et fichiers du test final restent locaux et exclus de Git.
 
 ## Réalisé
 
@@ -109,13 +109,25 @@ L'archive contient `in_time.csv` et `out_time.csv` : chacun a 261 colonnes de da
 - Sources brutes et intermédiaires inchangées ; les affectations et exports déjà figés restent identiques après réexécution. Aucun imputeur, scaler, encodeur appris, choix de variables ou modèle sur le test.
 - Limite à conserver : le jeu a été exploré et audité globalement avant sa réservation ; le test n'était pas inconnu depuis l'origine. Désormais, aucune sélection ou EDA guidant la modélisation ne doit l'utiliser. Les anciens notebooks globaux restent des traces historiques, pas le point de départ analytique des prochaines étapes.
 
+## Étape utilisateur 7 — EDA terminée
+
+- Notebook `05_EDA_HumanForYou.ipynb`, sept cellules exécutées dans un noyau neuf. Workshop officiel non fourni ; création selon toutes les notions demandées.
+- Développement exclusivement : 3 528 salariés, 1 176 groupes et 38 caractéristiques ; quatre constantes en tableau, 57 figures avec cinq commentaires sous chaque image.
+- Statistiques exhaustives, taux et effectifs, Pearson/Spearman, scatter/pairplot ciblés et analyses multivariées ; exports `results/metrics/eda/` et `results/figures/eda/`.
+- 570 départs (16,16 %). Présence moyenne 8,326 h chez les partants contre 7,551 h chez les restants, sans causalité ni assimilation au travail effectif. Salaires : moyennes différentes, médianes proches et contrastes variables selon les niveaux.
+- Chi-deux sur groupes complets/cohérents, 14 admissibles sur 15, correction Holm. Aucun filtre automatique de sélection ; variables personnelles non légitimées par une association.
+- Rapport `docs/RAPPORT_EDA.md`, explications `docs/ETAPE_07_PEDAGOGIE.md`, synthèse `docs/eda_summary.json`, preuves `docs/verification_etape_07.json`.
+- 11 tests ciblés réussis. Lecture analytique de test/raw/intermédiaires/consolidé bloquée durant l’exécution ; tous les fichiers traités et le split inchangés par empreintes. Aucun audit global relancé.
+- Débordement des taux Int8 et conversion nullable de heatmap corrigés, tests de non-régression. Paragraphes sous images et p-values affichées correctement.
+- 57 PNG valides et revue visuelle. Aucun modèle, imputation, standardisation ou sélection finale. Test réservé ; exposition historique toujours déclarée.
+
 ## Décisions ouvertes après réservation du test
 
 Validation croisée par groupes au sein du développement ; variables personnelles et redondances à retenir après EDA de développement ; métrique principale, coûts métier, algorithmes et budgets d'optimisation. La proportion 80/20, la graine 42 et l'affectation des groupes sont désormais figées ; ne pas les changer pour améliorer un résultat. Date de soutenance et éventuels formats imposés encore inconnus.
 
 ## Prochaine action
 
-Attendre les instructions de l'EDA sur les données de développement exclusivement. Ne pas ajuster d'imputation, standardisation, sélection, modèle, hyperparamètres ou seuil sur le test final. Ne pas créer une nouvelle séparation. Aucun entraînement avant les étapes autorisées.
+Attendre les instructions de prétraitement et validation sur développement. L’EDA est terminée ; aucun choix final de variables ni modèle. Ne pas ajuster d'imputation, standardisation, sélection, modèle, hyperparamètres ou seuil sur le test final. Ne pas créer une nouvelle séparation. Aucun entraînement avant les étapes autorisées.
 
 ## Reprise par une nouvelle session
 
