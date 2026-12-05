@@ -1,14 +1,14 @@
 # Plan de réalisation — HumanForYou
 
-Mis à jour le 3 décembre 2026.
+Mis à jour après l'exécution de l'audit ; horodatage exact dans `docs/verification_etape_03.json`.
 
-Le projet avance étape par étape selon les instructions détaillées de l'utilisateur. Le cadrage et l'étape utilisateur 2 (collecte et environnement) sont réalisés. Chaque étape met à jour `ETAT_PROJET.md` et les journaux concernés dans ce dossier autonome. Aucun calendrier n'est inventé en l'absence de date de soutenance.
+Le projet avance étape par étape selon les instructions détaillées de l'utilisateur. Le cadrage, l'étape utilisateur 2 (collecte et environnement) et l'étape utilisateur 3 (audit) sont réalisés. Chaque étape met à jour `ETAT_PROJET.md` et les journaux concernés dans ce dossier autonome. Aucun calendrier n'est inventé en l'absence de date de soutenance.
 
 | Étape | Travaux prévus | Critère de fin | Statut |
 |---|---|---|---|
 | 1. Cadrage et environnement | Formaliser objectifs, périmètre et protocole ; inventorier ensuite l'environnement et les versions | Cadrage disponible et environnement reproductible vérifié | Réalisé : venv, dépendances figées, kernel et notebook |
 | 2. Collecte | Vérifier les sources, organiser les copies de travail, tracer leur origine et leurs empreintes | Cinq sources accessibles, originaux inchangés | Réalisé avec fichiers fournis confirmés CESI ; téléchargement direct bloqué par authentification |
-| 3. Audit | Types, identifiants, valeurs manquantes, domaines, cohérences et profils répétés | Rapport et contrôles reproductibles sur les cinq sources | Pré-audit effectué ; formalisation à faire |
+| 3. Audit | Types, identifiants, valeurs manquantes, domaines, cohérences et profils répétés | Rapport et contrôles reproductibles sur les cinq sources | Réalisé : notebook exécuté, 555 lignes de dictionnaire, 82 règles, 13 figures, 23 tests réussis |
 | 4. Nettoyage | Définir les règles déterministes ; traiter noms, formats et anomalies avérées | Règles justifiées, nombre de lignes suivi, aucune correction arbitraire | À faire |
 | 5. Variables de badgeage | Apparier entrées/sorties, vérifier dates et durées, agréger par salarié | Calculs vérifiés sur des cas représentatifs ; unités et limites documentées | À faire |
 | 6. Fusion | Joindre les tables par identifiant et auditer les cardinalités | Une ligne par identifiant retenu ; pertes et doublons expliqués | À faire |

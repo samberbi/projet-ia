@@ -1,6 +1,6 @@
 # HumanForYou — Projet CESI Intelligence artificielle et Machine Learning
 
-Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : collecte et environnement. Aucun modèle n'est entraîné.** Les données originales sont conservées sans nettoyage.
+Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : audit terminé, avant nettoyage définitif. Aucun modèle n'est entraîné.** Les données originales sont conservées sans nettoyage.
 
 ## Démarrage sur ce PC Windows
 
@@ -116,6 +116,22 @@ git commit -m "Decrire ici l'etape realisee"
 `status` liste les changements, `diff` montre leur contenu et `commit` enregistre localement une version des fichiers ajoutés. Examiner les changements avant chaque enregistrement et ne pas utiliser `git add -f` pour forcer l'ajout des données ignorées. Le dépôt contient un premier enregistrement de la collecte et de l'environnement.
 
 ## Suivi et pédagogie
+
+L'audit complet est dans `notebooks/01_Audit_Donnees.ipynb`, exécuté avec le kernel **Python (HumanForYou)** :
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/01_Audit_Donnees.ipynb
+```
+
+Le rapport est `docs/RAPPORT_AUDIT.md`, le dictionnaire complet `docs/DICTIONNAIRE_DONNEES.html` et les explications détaillées `docs/ETAPE_03_PEDAGOGIE.md`. Les tableaux et toutes les valeurs uniques se trouvent dans `results/metrics/audit/` ; les 13 graphiques dans `results/figures/audit/`. Les cinq fichiers `*_value_counts.csv.gz` conservent toutes les fréquences ; pandas peut les lire avec `pd.read_csv(...)` sans décompression manuelle.
+
+Pour réexécuter l'audit depuis un noyau neuf et tous les contrôles :
+
+```powershell
+.\.venv\Scripts\python.exe src/verify_audit.py
+```
+
+Le résultat daté est enregistré dans `docs/verification_etape_03.json`. Le notebook contient les premières observations et des résumés : ces sorties peuvent contenir des extraits de données, même si les CSV bruts et les exports par salarié sont ignorés par Git. Le dépôt reste local ; revoir ces extraits avant tout partage futur.
 
 Lire `ETAT_PROJET.md` puis `PLAN_PROJET.md` pour reprendre le travail. La documentation détaillée de cette étape est dans `docs/ETAPE_02_COLLECTE_ENVIRONNEMENT.md`. Les journaux de décisions, la bibliographie et le cadrage sont dans `docs/`. Les documents situés un niveau au-dessus de `HumanForYou` sont les documents de cadrage initiaux ; le suivi actuel est désormais dans ce dossier autonome.
 

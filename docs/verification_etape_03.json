@@ -1,0 +1,363 @@
+{
+  "checked_at_utc": "2026-12-05T13:21:58.295316+00:00",
+  "status": "passed",
+  "notebook": "notebooks/01_Audit_Donnees.ipynb",
+  "fresh_kernel": true,
+  "code_cells_executed": 10,
+  "code_cell_errors": 0,
+  "pytest_exit_code": 0,
+  "pytest_output": ".......................                                                  [100%]\n23 passed in 5.21s",
+  "raw_sha256_before": {
+    "employee_survey_data.csv": "977dd83c8c96d116d5e330015dd15f01e41659bf6f64ea4beb9e340bad303ccb",
+    "general_data.csv": "24cda1ad8364b860744bc87674bcd052fe3349a21aa2926a7232792f6688ea6e",
+    "in_out_time.zip": "0b43d8aa964b75a24794e51ef47dd6ba3eba443b11f1ae930471adb5287a76da",
+    "in_time.csv": "d14c8b33188a42aabb0355469df0a23b081a7043e7d4cec8b2d7d2157648c9d8",
+    "manager_survey_data.csv": "bcc7f475987560a3a2a756fc6460ee7e1f933467f74819267baf40bf44d5be38",
+    "out_time.csv": "7170702fa1583f93b476d975f3c22de0c87e79a928218eade14b984d0e134948"
+  },
+  "raw_files_unchanged": true,
+  "figures_validated": [
+    "results/figures/audit/badgeages_amplitudes.png",
+    "results/figures/audit/badgeages_correlation_manquants_dates.png",
+    "results/figures/audit/badgeages_manquants_calendrier.png",
+    "results/figures/audit/boxplots_rh_iqr.png",
+    "results/figures/audit/employee_survey_data_missingno_bar.png",
+    "results/figures/audit/employee_survey_data_missingno_matrix.png",
+    "results/figures/audit/general_data_missingno_bar.png",
+    "results/figures/audit/general_data_missingno_matrix.png",
+    "results/figures/audit/in_time_missingno_matrix.png",
+    "results/figures/audit/manager_survey_data_missingno_bar.png",
+    "results/figures/audit/manager_survey_data_missingno_matrix.png",
+    "results/figures/audit/out_time_missingno_matrix.png",
+    "results/figures/audit/rh_missingno_heatmap.png"
+  ],
+  "artifacts": [
+    {
+      "path": "results/metrics/audit/atypiques_iqr.csv",
+      "size_bytes": 801,
+      "sha256": "7265db9034687047d54cc54ca159203b1bbe6c5fba1e70a27febe6eb86eb4c5c"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_amplitudes_iqr.csv",
+      "size_bytes": 213,
+      "sha256": "1e1246968af7d3a3953c9abffe6ba32a55b6372ea21f4b35b3b852d1a5cfbf64"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_controles_temporaux.csv",
+      "size_bytes": 360,
+      "sha256": "5b9aacc5670cd636aad046dd1db213163a71679dab02c4d43c898c1a17d11fd4"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_correlation_manquants_dates.csv",
+      "size_bytes": 1321968,
+      "sha256": "d32f6e84acf3458a8b7d4fd75925825694c053c55c73e4d15e15b44c59903675"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_distributions_salaries.csv",
+      "size_bytes": 543,
+      "sha256": "0662ba70255a287df0db38988279a80db6212ee140a678f4d4f1e197d3bdee82"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_par_date.csv",
+      "size_bytes": 14829,
+      "sha256": "04e04c1fc352d880be33857487544a045bab889fbfa2734f4b6b99e8115ce0ae"
+    },
+    {
+      "path": "results/metrics/audit/badgeages_par_salarie_audit.csv",
+      "size_bytes": 210996,
+      "sha256": "79013f310f2e43838915682ab9a1ee5360fa17c0c8c99c83812c0ebcd99e9e68"
+    },
+    {
+      "path": "results/metrics/audit/coherence_groupes.csv",
+      "size_bytes": 21461,
+      "sha256": "7dafa0e1aeecf33cc771ac476b57c0de24f12b49c6180ec06ed2aefa70b5bc6e"
+    },
+    {
+      "path": "results/metrics/audit/constantes.csv",
+      "size_bytes": 145,
+      "sha256": "b61a26512021d1da2a6917c6680f5e28812590aa9f6bedee27262840645cbbf5"
+    },
+    {
+      "path": "results/metrics/audit/controles_metier.csv",
+      "size_bytes": 14160,
+      "sha256": "15c4eab03bb769551c73f0eec865924d7fd772ed68abc398bd4089891b17ff2a"
+    },
+    {
+      "path": "results/metrics/audit/dictionnaire_complet.csv",
+      "size_bytes": 514575,
+      "sha256": "6bae244465ed3cebc05f19ce9c778bd41145fa1e8f74b7db28b7ecf995f5726a"
+    },
+    {
+      "path": "results/metrics/audit/distribution_cible_audit.csv",
+      "size_bytes": 41,
+      "sha256": "46889fc081c798aa49fb9896a1fc79f808016025b211f3e15897ce01df4c725b"
+    },
+    {
+      "path": "results/metrics/audit/employee_survey_data_describe.csv",
+      "size_bytes": 359,
+      "sha256": "0b4ba2699db095bc484dfa613b34b9b910df7ce685e68e74991e70347f8d4a22"
+    },
+    {
+      "path": "results/metrics/audit/employee_survey_data_head.csv",
+      "size_bytes": 146,
+      "sha256": "0b8f083cea7dedc78cc429db8d84bbee84b5f72a46a69a7610fac2ab2e2b4abb"
+    },
+    {
+      "path": "results/metrics/audit/employee_survey_data_info.txt",
+      "size_bytes": 483,
+      "sha256": "6e8883d204ac161622289da38c8c81020f176a7056a014ffdd1530f5680e70e3"
+    },
+    {
+      "path": "results/metrics/audit/employee_survey_data_value_counts.csv.gz",
+      "size_bytes": 12243,
+      "sha256": "6bc0a30795a20f9fb33aada93a6ff9aa2216ef783c0e5395256934d2b6ba4f51"
+    },
+    {
+      "path": "results/metrics/audit/general_data_describe.csv",
+      "size_bytes": 1664,
+      "sha256": "509ac71ac7b44ef14218df36886cc952faee4a1ba66ee61b36b8607aa9236d2e"
+    },
+    {
+      "path": "results/metrics/audit/general_data_head.csv",
+      "size_bytes": 974,
+      "sha256": "8a9e3284a6eccdc57629ac0e13cc5a0ee4cc4cc01cbe19de4fe7e256a38c0b01"
+    },
+    {
+      "path": "results/metrics/audit/general_data_info.txt",
+      "size_bytes": 1601,
+      "sha256": "b5e82144f3a01f28228783a40e3af2f98e0bd580b5a54c0e60a3b6624d55abb1"
+    },
+    {
+      "path": "results/metrics/audit/general_data_value_counts.csv.gz",
+      "size_bytes": 22580,
+      "sha256": "206b2a0ed92e078d233afc28562aa48b7453326065a20cf91e9bc2e5c9fce723"
+    },
+    {
+      "path": "results/metrics/audit/groupes_profils_audit.csv",
+      "size_bytes": 52935,
+      "sha256": "0b842b777df2dd26d120dd4c865ae2d86b21a92e4997f85bcddb660115668b4e"
+    },
+    {
+      "path": "results/metrics/audit/identifiants.csv",
+      "size_bytes": 360,
+      "sha256": "5cfd3fe9581cfd78023e92532f66e31c8e521fa60c1ce450dd4c7025ff5d129e"
+    },
+    {
+      "path": "results/metrics/audit/identifiants_inter_fichiers.csv",
+      "size_bytes": 895,
+      "sha256": "04861e234658257ac28df76fd3b0d9c2239c714e6c6e49b82ff606a82f63d4e1"
+    },
+    {
+      "path": "results/metrics/audit/in_time_describe.csv",
+      "size_bytes": 11237,
+      "sha256": "16f2a287b3f3724ca020f735fae9ef734e3771cb10a3fe42cfb399579ef0be6e"
+    },
+    {
+      "path": "results/metrics/audit/in_time_head.csv",
+      "size_bytes": 26816,
+      "sha256": "a52605dff54c3641d6c53feee87b6b42c8675d420ef0e6cba5e83afa46f02f44"
+    },
+    {
+      "path": "results/metrics/audit/in_time_info.txt",
+      "size_bytes": 11232,
+      "sha256": "2ed62d8234b29512432094a781b06a15f10e07ede65babbe8368135bcfad29a7"
+    },
+    {
+      "path": "results/metrics/audit/in_time_statistiques_heures.csv",
+      "size_bytes": 36494,
+      "sha256": "5603138be00658639fa8ab40a2f3f131559a99f1e45719e5ca13ac7dd0027bf7"
+    },
+    {
+      "path": "results/metrics/audit/in_time_value_counts.csv.gz",
+      "size_bytes": 3142769,
+      "sha256": "d36bd3898e67ee0f1e2a893e460470ebb2b0fe278e247cfafba68d9db6cac0dc"
+    },
+    {
+      "path": "results/metrics/audit/manager_survey_data_describe.csv",
+      "size_bytes": 268,
+      "sha256": "271570ec90956e579428930c72edc94186aa9546fbc1d3d9a42dd81149f4ef89"
+    },
+    {
+      "path": "results/metrics/audit/manager_survey_data_head.csv",
+      "size_bytes": 83,
+      "sha256": "59afe26f60e6e6061adc57ac129c6ee23c20d611592262f037e54a3ef56e7cd4"
+    },
+    {
+      "path": "results/metrics/audit/manager_survey_data_info.txt",
+      "size_bytes": 391,
+      "sha256": "ec38809784961d3ff6a5ff17377a145981801395dcba8989db12dc5f58280fa6"
+    },
+    {
+      "path": "results/metrics/audit/manager_survey_data_value_counts.csv.gz",
+      "size_bytes": 12019,
+      "sha256": "dc199cd756487f8e6397a9108f22ebd5749cfd7335252ad48f2fa858c6f45511"
+    },
+    {
+      "path": "results/metrics/audit/manquants_rh_cooccurrences.csv",
+      "size_bytes": 258,
+      "sha256": "46627684cd123863c82304c53fc7e678c5db1f3869f2930af4f93bc0e1f4f9c3"
+    },
+    {
+      "path": "results/metrics/audit/manquants_rh_correlation_phi.csv",
+      "size_bytes": 658,
+      "sha256": "25856aaf87e36ee0ed03ef30865a574a01c645f2e7fdfe0471770627d15ca66f"
+    },
+    {
+      "path": "results/metrics/audit/manquants_rh_motifs.csv",
+      "size_bytes": 204,
+      "sha256": "c7b0693aceee33f8a119a9265f1e7ee23dead3f1891520b42eb0eb8a8206afb5"
+    },
+    {
+      "path": "results/metrics/audit/manquants_selon_variables_observees.csv",
+      "size_bytes": 2856,
+      "sha256": "f7cc9d31455d592592a3aad4e9b55d686b798bad1066eea0ffa3f9ee0998e83f"
+    },
+    {
+      "path": "results/metrics/audit/multiplicites_profils_stricts.csv",
+      "size_bytes": 54,
+      "sha256": "2c7a573a2afdc6cde11f66ac32c73e7c1f03646a8cc160cf6de7af6ef9921323"
+    },
+    {
+      "path": "results/metrics/audit/observations_signalees_regles.csv",
+      "size_bytes": 908,
+      "sha256": "93b4c952c6cd2b671dfb9615c32e37b427631cb39ae72603b4933dc2a3f0747f"
+    },
+    {
+      "path": "results/metrics/audit/out_time_describe.csv",
+      "size_bytes": 11233,
+      "sha256": "3ebcfb3168905d656899f28d66e40cfa6491b73b907071367fc77f746815f37c"
+    },
+    {
+      "path": "results/metrics/audit/out_time_head.csv",
+      "size_bytes": 26816,
+      "sha256": "fecd39c0bfba2ee2eb5fb9e8e61a1562ba7c6c0ea466573d1c50921c0393bda1"
+    },
+    {
+      "path": "results/metrics/audit/out_time_info.txt",
+      "size_bytes": 11232,
+      "sha256": "2ed62d8234b29512432094a781b06a15f10e07ede65babbe8368135bcfad29a7"
+    },
+    {
+      "path": "results/metrics/audit/out_time_statistiques_heures.csv",
+      "size_bytes": 36393,
+      "sha256": "3259dcd971b88afbea6ab11ffba3d872a9b9d2346a3d5f39d5425935bc4a8e05"
+    },
+    {
+      "path": "results/metrics/audit/out_time_value_counts.csv.gz",
+      "size_bytes": 4694067,
+      "sha256": "df0500aa84cbf2f95b9048f8289a6f6cb8b133863e56ffeb594d9a363ed5e3cc"
+    },
+    {
+      "path": "results/metrics/audit/profils_par_fichier.csv",
+      "size_bytes": 566,
+      "sha256": "15989831fece9e38e00228d75b7480e8e776939973147b5dbbe92d09bf03e832"
+    },
+    {
+      "path": "results/metrics/audit/profils_proches_noyaux_distincts.csv",
+      "size_bytes": 62,
+      "sha256": "ac7828a07b56147d413014d7e98b3145ee121af886a87a871bb5184528210435"
+    },
+    {
+      "path": "results/metrics/audit/registre_anomalies.csv",
+      "size_bytes": 10024,
+      "sha256": "7dcedb83f2a9dc9b1a2b91cfa6c89c071a8b6fa358f7c0dd34bb9b37dabcc836"
+    },
+    {
+      "path": "results/metrics/audit/repetitions_badgeages_dans_groupes_rh.csv",
+      "size_bytes": 19537,
+      "sha256": "4f0385ac37c0fc394b7f5f5b57632a0428b1c7e27a8815b6b6ba69b0d1e224bf"
+    },
+    {
+      "path": "results/metrics/audit/representations_manquantes.csv",
+      "size_bytes": 21045,
+      "sha256": "c2c6dbcd29cb9259c2d3de2faedeaeca1ea71d4c9c9f8b37c8084c17508521ec"
+    },
+    {
+      "path": "results/metrics/audit/risque_fuite_theorique.csv",
+      "size_bytes": 636,
+      "sha256": "56e25d09cba12b927c078361fb2450ea94b8ab5cd89ac8edb60ff1d9596d797e"
+    },
+    {
+      "path": "results/metrics/audit/structure_colonnes.csv",
+      "size_bytes": 297907,
+      "sha256": "e0356c0383157323a5554cd5be53b6965f5fbf4a3871033df97c465e0d693e14"
+    },
+    {
+      "path": "results/metrics/audit/structure_fichiers.csv",
+      "size_bytes": 403,
+      "sha256": "de3538b097c47e5106b79a509c87f81c9f84dc04de264ed6d8ce53033ed7cde4"
+    },
+    {
+      "path": "results/metrics/audit/synthese_audit.json",
+      "size_bytes": 6224,
+      "sha256": "f6c24a9304f8a0e22c5871e57b2d24b031a02a1602d835bf0780ef84310b43d4"
+    },
+    {
+      "path": "results/figures/audit/badgeages_amplitudes.png",
+      "size_bytes": 37891,
+      "sha256": "7d65748752289dd7164267901287577f26829640b911c3f7cdb98d40098b6602"
+    },
+    {
+      "path": "results/figures/audit/badgeages_correlation_manquants_dates.png",
+      "size_bytes": 198744,
+      "sha256": "bd64dbb421a410813e70febdfce488ebef7aa57cd6c73e69d73974b1785c5ff6"
+    },
+    {
+      "path": "results/figures/audit/badgeages_manquants_calendrier.png",
+      "size_bytes": 69888,
+      "sha256": "aba1c8ddf421af693799d58e88d2fce230d3b7ff162bc77bd6d1b8ccaa4f9258"
+    },
+    {
+      "path": "results/figures/audit/boxplots_rh_iqr.png",
+      "size_bytes": 137003,
+      "sha256": "1b36e3b87b14d05670b9faa600df173c915e5f733127d0b72b453f066daac358"
+    },
+    {
+      "path": "results/figures/audit/employee_survey_data_missingno_bar.png",
+      "size_bytes": 35196,
+      "sha256": "14b631db2bbaec1277487eb4252fa12dd9018ed00ff6767822886ef114600441"
+    },
+    {
+      "path": "results/figures/audit/employee_survey_data_missingno_matrix.png",
+      "size_bytes": 45566,
+      "sha256": "c75aec716c7241e356d1034b0484246ed296649e6847f963f3fc7be5496e6f29"
+    },
+    {
+      "path": "results/figures/audit/general_data_missingno_bar.png",
+      "size_bytes": 68640,
+      "sha256": "1b9004661199e87991e39fbd4cad44857a932eaf681404acdfa174cbea1ac3fc"
+    },
+    {
+      "path": "results/figures/audit/general_data_missingno_matrix.png",
+      "size_bytes": 76382,
+      "sha256": "1dfad8a8e8cdb2e85bb7b711356b73de538dbb43f784f087c17f905cb7177e03"
+    },
+    {
+      "path": "results/figures/audit/in_time_missingno_matrix.png",
+      "size_bytes": 83353,
+      "sha256": "a9d6770b92c6c18db721d537478b8dd0c446d8a629ca10aadae9bee2ed207c7c"
+    },
+    {
+      "path": "results/figures/audit/manager_survey_data_missingno_bar.png",
+      "size_bytes": 29378,
+      "sha256": "9e4493789e03e693e80c3f97bfd7f23749c13ffb02aa7cf61bbd6d621c67ce11"
+    },
+    {
+      "path": "results/figures/audit/manager_survey_data_missingno_matrix.png",
+      "size_bytes": 40415,
+      "sha256": "ac3b080219c6342f6e9cca1ba208655137a97413147963a2c675e41bfdbdb60d"
+    },
+    {
+      "path": "results/figures/audit/out_time_missingno_matrix.png",
+      "size_bytes": 83674,
+      "sha256": "1eefd3cea412da98d0c37965127d1e5a6da47e02e8f6106f537430beed9de7ec"
+    },
+    {
+      "path": "results/figures/audit/rh_missingno_heatmap.png",
+      "size_bytes": 55386,
+      "sha256": "20ef4d5821effeb163e8fadc2ea88c7988c0af9eae5443a15bffbb950b7a3528"
+    }
+  ],
+  "duration_seconds": 58.75,
+  "scope": "Audit seulement ; aucun nettoyage définitif ni modèle"
+}

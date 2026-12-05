@@ -29,3 +29,7 @@ Conserver les essais moins bons et les échecs utiles. Une amélioration n'est a
 ## Point d'étape — 3 décembre 2026, collecte et environnement
 
 Toujours aucune expérimentation ML. Les tests utilisent des exemples artificiels pour vérifier des fonctions, sans entraîner un modèle. Le XML des tests dans `results/metrics/` n'est pas une métrique prédictive. Le notebook de collecte n'effectue que les imports, contrôles de versions et d'intégrité, et l'affichage des dimensions.
+
+## Étape utilisateur 3 — audit terminé
+
+Aucun modèle entraîné, aucune partition sauvegardée et aucune optimisation. Les calculs illustratifs de risque de fuite (48 % de groupes partagés et 96 % de lignes test avec un membre en apprentissage pour des groupes de trois à 20 % de test sous affectation indépendante) sont des probabilités théoriques, pas des métriques ML. Les statistiques globales de qualité et les sorties d'audit ne constituent pas une expérimentation prédictive.

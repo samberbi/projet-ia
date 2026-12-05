@@ -24,3 +24,16 @@ Cette grille s'appuie sur les sept exigences citées dans l'énoncé. Le référ
 | E011 | Sobriété technique | Conserver les logiciels déjà présents ; ne pas installer SHAP ni Imbalanced-learn | Installation limitée au venv et aux dépendances nécessaires |
 
 Le dossier de travail se trouve dans l'espace OneDrive préexistant de l'utilisateur. La synchronisation OneDrive n'a pas été modifiée et n'est pas assimilée à une garantie d'absence de synchronisation distante.
+
+## Étape utilisateur 3 — audit
+
+| ID | Enjeu | Décision appliquée | Preuve ou limite |
+|---|---|---|---|
+| E012 | Préserver les individus | Ne pas supprimer des salariés distincts au motif de caractéristiques identiques | Badgeages distincts ; diagnostic par groupes sans suppression |
+| E013 | Éviter une lecture disciplinaire | Appeler sortie−entrée « amplitude de présence » ; ne pas transformer NA en absence injustifiée | Rapport, dictionnaire et figures ; causes inconnues |
+| E014 | Ne pas inventer le mécanisme du manque | Distinguer constat, hypothèse MCAR/MAR/MNAR et preuve manquante | Aucun mécanisme proclamé vrai ; aucune imputation |
+| E015 | Partage des résultats | Les notebooks exécutés contiennent les premières observations et des résumés demandés | Les CSV bruts et exports individuels sont ignorés par Git, mais le notebook suivi contient des extraits ; dépôt local sans diffusion, revue nécessaire avant partage |
+| E016 | Prudence sur l'âge | Les 24 cas Age=18 et Over18=Y signalent une convention à clarifier | Aucune correction automatique et aucune conclusion juridique |
+| E017 | Validité de l'évaluation | Déclarer que l'audit global et l'exploration antérieure ont exposé l'ensemble du jeu | Futur test non présenté comme inconnu depuis l'origine ; pas d'optimisation à cette étape |
+
+Les taux de manque selon le genre et l'organisation servent uniquement au diagnostic descriptif. Les profils répliqués et petits effectifs ne justifient pas une interprétation causale ni une politique ciblant un groupe personnel.

@@ -26,3 +26,19 @@ Pour les prochaines décisions, consigner date, problème, options, choix, argum
 | T013 | Conserver le nom pandas `Unnamed: 0` à cette étape | L'en-tête brut est vide ; le nom est attribué par le lecteur, pas présent dans le CSV | Appliquée ; comparaison des lecteurs corrigée après un premier échec |
 | T014 | Figer les versions directes et conserver un verrou complet Windows | Reproduction et suivi des mises à jour ; le verrou peut comporter des dépendances propres à Windows | Appliquée ; requirements et rapport de versions |
 | T015 | Centraliser le suivi actif dans le dossier autonome HumanForYou | Évite la dépendance aux fichiers parents et pièces jointes temporaires | Appliquée ; journaux dans docs, état et plan à la racine |
+
+## Étape utilisateur 3 — audit, horodatages dans la vérification
+
+| ID | Décision | Justification et alternative | Statut / contrôle |
+|---|---|---|---|
+| T016 | Double lecture interprétée/brute pour les NA | Distingue `NA` réellement présent de `NaN`, `pd.NA` ou `NaT` créés en mémoire | Appliquée ; seul marqueur observé NA, aucune conversion de source |
+| T017 | Exporter toutes les fréquences en CSV gzip | Évite un notebook contenant des millions de lignes ; ne tronque pas le calcul | Appliquée ; cinq exports, totaux de chaque colonne testés |
+| T018 | Dictionnaire par occurrence, y compris chaque colonne-date | Couvre exactement les cinq sources sans masquer les centaines de champs temporels | Appliquée ; couverture des 555 occurrences testée |
+| T019 | Noyaux de profils définis sur caractéristiques complètes, sans cible | Sépare les variations de manque des contradictions observées ; pas d'imputation entre copies | Appliquée en diagnostic ; 1 470 groupes de trois, 102 motifs de manque variables, zéro conflit renseigné |
+| T020 | Conserver les salariés malgré les répétitions RH | Identifiants et badgeages distincts ; absence de preuve d'une ligne à supprimer | Appliquée ; recommandation future de découpage par groupes, pas de split exécuté |
+| T021 | IQR seulement comme signal descriptif quantitatif | Les scores ordinaux n'ont pas d'écarts métriques certifiés ; atypique ne signifie pas erroné | Appliquée ; aucune suppression, troncature ou winsorisation |
+| T022 | Isoler les vues temporelles d'audit | Parsing coercitif suivi d'un compte des échecs ; dernière sortie connue recherchée seulement pour le contrôle de chevauchement | Appliquée en mémoire ; aucun timestamp imputé dans raw ou processed |
+| T023 | Conserver les ambiguïtés promotion/augmentation, jours/occurrences et Over18 | Les noms et le texte du sujet ne suffisent pas à arbitrer | Documentées ; clarification à décider avant traitement définitif |
+| T024 | Ne pas inférer MCAR/MAR/MNAR à partir des seules heatmaps | Rareté des manquants, dépendance des profils et mécanisme non observé | Appliquée ; diagnostics descriptifs sans test naïf d'indépendance |
+
+L'avertissement pandas relatif à `dayofweek` a été traité en utilisant `day_of_week`. Les résultats exécutés et la preuve de non-modification des originaux sont dans `verification_etape_03.json`.

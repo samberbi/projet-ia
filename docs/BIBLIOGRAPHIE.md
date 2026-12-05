@@ -54,3 +54,18 @@ La page Kaggle a été ouverte par le lecteur web, mais son contenu exploitable,
 | S006 | Projet Pytest, [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html), consulté le 03/12/2026 | Exécution des contrôles avec `python -m pytest` dans le bon environnement | Documentation évolutive ; résultats consignés localement ; licence non vérifiée ici |
 
 Les explications et le code ont été rédigés pour ce projet ; aucune solution Kaggle n'a été copiée. Les licences et obligations de redistribution des bibliothèques et données devront être vérifiées avant une éventuelle diffusion publique.
+
+## Sources utilisées pour l'étape 3 — audit
+
+Consultation pendant la réalisation de l'audit ; horodatages d'exécution dans `verification_etape_03.json`. Les explications sont reformulées pour ce projet et aucun module d'imputation supplémentaire n'est installé.
+
+| ID | Référence primaire ou officielle | Apport concret | Limites et impact sur les choix |
+|---|---|---|---|
+| S007 | Projet pandas, [DataFrame.describe](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html) | Statistiques selon les types, `include='all'`, effectifs et quartiles | Un type numérique ne prouve pas un sens quantitatif ; distinction dictionnaire/stockage conservée |
+| S008 | Projet Missingno, [documentation du dépôt](https://github.com/ResidentMario/missingno) | Matrices, barres, corrélations d'indicatrices et exclusion des variances nulles dans la heatmap | Un graphique de manque ne démontre pas MCAR/MAR/MNAR ; matrices sur toutes les lignes, repères mensuels pour les 261 dates |
+| S009 | NIST/SEMATECH, [What are outliers in the data?](https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm) | Quartiles et bornes IQR à 1,5 fois l'écart interquartile | Convention de signalement, pas une preuve d'erreur ; aucun filtrage automatique |
+| S010 | Stef van Buuren, Flexible Imputation of Missing Data, [§1.2 MCAR, MAR, MNAR](https://stefvanbuuren.name/fimd/sec-MCAR.html) | Cadre conceptuel des mécanismes de manque et de leurs hypothèses | Les seuls fichiers observés ne permettent pas une identification certaine ; recommandations de clarification et de sensibilité, aucune imputation définitive |
+| S011 | Projet scikit-learn, [Common pitfalls — data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) | Nécessité de séparer les informations d'apprentissage et d'évaluation | La formule de risque de partage de groupes est dérivée dans le projet sous hypothèse indépendante ; pas une performance ni un résultat publié attribué à cette page |
+| S012 | Projet Jupyter, [Executing notebooks — NBClient](https://nbclient.readthedocs.io/en/latest/client.html) | Exécution dans un noyau neuf, dossier de travail, délais et hooks de progression | Le contrôle exécute réellement les cellules ; la validation visuelle des figures reste complémentaire |
+
+Les licences de redistribution documentaire ne sont pas auditées ici ; les liens identifient les sources et aucun long extrait ni code de projet externe n'a été reproduit. Le référentiel ALTAI n'est toujours pas déclaré étudié au-delà des exigences déjà citées dans l'énoncé.
