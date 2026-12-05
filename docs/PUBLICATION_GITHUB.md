@@ -14,3 +14,15 @@ Les exclusions de sources complètes et du venv restent en place : `data/raw/`, 
 L'accès GitHub utilise le gestionnaire de connexion Git déjà configuré, sans enregistrer de jeton dans un fichier ni dans l'URL du dépôt. Le contenu à pousser et l'historique sont examinés pour des fichiers de connexion et des motifs de secrets avant publication. Aucun push forcé ni modification d'un dépôt tiers n'est prévu.
 
 L'état effectif, l'URL et la vérification du commit distant sont consignés à la fin de la publication dans le suivi du projet. Ce document décrit le périmètre ; il ne revendique pas une diffusion des CSV sources complets.
+
+## Publication effectuée et contrôlée
+
+- Dépôt public : https://github.com/samberbi/projet-ia.
+- Branche `main` poussée, avec tout l'historique local des étapes précédentes ; suivi configuré sur `origin/main`.
+- Commit des livrables et résultats : `ae8602350267233548351e0e60d6ee76baa2a795`. La présente documentation de contrôle est ajoutée ensuite, sans changement des livrables calculés.
+- Vérification sans authentification de l'API publique : visibilité publique et présence du notebook, du rapport et du CSV annuel confirmées ; tête distante identique au commit local envoyé.
+- CSV annuel relu depuis GitHub : SHA-256 identique au manifeste et au fichier local, `9179dd919bdc77844f349e8ecd8de99df5f0f0556d83f31335507ecb4b831145`.
+- Examen du contenu versionné et de l'historique : aucun motif de secret connu détecté ; aucun fichier du venv ni CSV source complet ajouté. Ce contrôle ne prétend pas constituer une garantie universelle sur toute chaîne possible.
+- `.gitattributes` conserve les octets des exports calculés afin que Git ne modifie pas leurs fins de ligne et n'invalide pas les empreintes enregistrées. Les espaces d'alignement générés par `pandas.info()` sont conservés.
+
+Les 45 tests et l'exécution du notebook sont consignés dans `verification_etape_05.json`. Les deux figures ont été ouvertes et revues : titres, axes, unités et corrélations lisibles, constante exclue de la matrice et aucune représentation de la cible.

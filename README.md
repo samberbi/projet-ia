@@ -1,5 +1,7 @@
 # HumanForYou — Projet CESI Intelligence artificielle et Machine Learning
 
+Dépôt GitHub public : [samberbi/projet-ia](https://github.com/samberbi/projet-ia), créé et poussé sur demande de l'utilisateur.
+
 Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : feature engineering des badgeages terminé, sans imputation statistique ni modèle entraîné.** Les sources sont intactes ; les versions harmonisées et les indicateurs annuels sont dans `data/intermediate/`.
 
 ## Démarrage sur ce PC Windows

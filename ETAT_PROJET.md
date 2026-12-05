@@ -4,7 +4,7 @@ Dernière mise à jour : après le feature engineering du 5 décembre 2026 ; hor
 
 ## Position actuelle
 
-Le cadrage, la collecte, l'environnement, l'audit, le nettoyage structurel et l'étape 5 de feature engineering des badgeages sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. L'utilisateur a aussi demandé la création et le push d'un dépôt GitHub public `projet-ia` sur son compte `samberbi` ; voir `docs/PUBLICATION_GITHUB.md` pour le périmètre.
+Le cadrage, la collecte, l'environnement, l'audit, le nettoyage structurel et l'étape 5 de feature engineering des badgeages sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. Le dépôt public demandé est créé et poussé : https://github.com/samberbi/projet-ia ; voir `docs/PUBLICATION_GITHUB.md` pour le périmètre et la vérification.
 
 ## Réalisé
 
@@ -96,7 +96,7 @@ Traitement final des répétitions ; construction des groupes ; règles de badge
 
 ## Prochaine action
 
-Terminer la publication publique demandée, puis attendre les instructions de l'étape suivante (fusion des données). Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement sans ces instructions.
+Publication publique terminée et vérifiée. Attendre les instructions de l'étape suivante (fusion des données). Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement sans ces instructions.
 
 ## Reprise par une nouvelle session
 
