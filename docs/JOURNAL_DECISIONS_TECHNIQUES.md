@@ -42,3 +42,18 @@ Pour les prochaines décisions, consigner date, problème, options, choix, argum
 | T024 | Ne pas inférer MCAR/MAR/MNAR à partir des seules heatmaps | Rareté des manquants, dépendance des profils et mécanisme non observé | Appliquée ; diagnostics descriptifs sans test naïf d'indépendance |
 
 L'avertissement pandas relatif à `dayofweek` a été traité en utilisant `day_of_week`. Les résultats exécutés et la preuve de non-modification des originaux sont dans `verification_etape_03.json`.
+
+## Étape utilisateur 4 — nettoyage structurel
+
+| ID | Décision | Justification et alternative | Statut / contrôle |
+|---|---|---|---|
+| T025 | Noms snake_case, clé employee_id, alias years_with_current_manager | Unifie les cinq tables en préservant les ambiguïtés sémantiques ; dates ISO gardées comme labels | 33 renommages, aucun changement de valeur |
+| T026 | Types nullables explicites, scores Int64 avec ordinalité documentée | Évite faux zéros et décimales de codes ; catégories en chaînes sans encodage de modèle | Schéma par colonne et relecture exacte testée |
+| T027 | Pas de suppression sur ressemblances, blocage sur clé contradictoire | Les badgeages des profils RH répétés diffèrent ; aucune valeur vraie à choisir arbitrairement | Zéro suppression réelle ; fonctions testées sur cas synthétiques séparés |
+| T028 | Reconnaître NA/vide et retirer uniquement les espaces de bord | Normalisation déterministe, pas d'estimation ; pas de rapprochement flou de catégories | Zéro espace à retirer et zéro variante attestée ; 218 271 NA normalisés en mémoire et conservés |
+| T029 | Préserver atypiques, constantes et 24 cas Over18 | Aucune correction connue, pas de preuve justifiant une suppression/plafonnement | IQR et toutes les valeurs renseignées identiques |
+| T030 | CSV plus schéma et manifeste plutôt qu'un nouveau moteur de stockage | Lisible, portable, dépendances inchangées ; CSV seul ne conserve pas les types | Cinq exports relus avec mêmes types et valeurs ; SHA-256 enregistrés |
+| T031 | Apprendre les imputeurs uniquement dans le futur pipeline sur train | Prévient la fuite ; médiane quantitative envisagée, ordinal/catégoriel à décider | Aucune imputation statistique ni imputeur ajusté |
+| T032 | Comparaison stricte de la cohorte audité/nettoyé | L'audit actuel ne justifie aucun changement de valeur métier | 31 tests passent ; export bloqué si changement inattendu de cohorte |
+
+Les journaux par colonne comportent comptes et exemples réels. Les CSV de suppression et de cellules invalides sont vides de cas observés ; aucune action n'a été inventée. Les contrôles exécutés sont dans `verification_etape_04.json`.

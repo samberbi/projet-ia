@@ -37,3 +37,13 @@ Le dossier de travail se trouve dans l'espace OneDrive préexistant de l'utilisa
 | E017 | Validité de l'évaluation | Déclarer que l'audit global et l'exploration antérieure ont exposé l'ensemble du jeu | Futur test non présenté comme inconnu depuis l'origine ; pas d'optimisation à cette étape |
 
 Les taux de manque selon le genre et l'organisation servent uniquement au diagnostic descriptif. Les profils répliqués et petits effectifs ne justifient pas une interprétation causale ni une politique ciblant un groupe personnel.
+
+## Étape utilisateur 4 — nettoyage structurel
+
+| ID | Enjeu | Décision appliquée | Preuve ou limite |
+|---|---|---|---|
+| E018 | Représentation fidèle des personnes | Conserver tous les salariés ; une valeur manquante ou des caractéristiques similaires ne justifient pas une exclusion | 4 410 salariés par table, zéro suppression |
+| E019 | Absence de vérité inventée | Ne pas arbitrer Over18, promotion/augmentation ou jours/occurrences sans preuve | Points de vigilance conservés et documentés |
+| E020 | Valeurs financières et surveillance | Conserver les hauts salaires plausibles et ne pas remplir les badgeages | Valeurs renseignées et masques de manque identiques avant/après |
+| E021 | Validité de l'évaluation | Différer moyenne, médiane, mode, KNN et imputation prédictive aux plis d'apprentissage | Aucune statistique utilisée pour remplacer un NA, aucune cible imputée |
+| E022 | Protection des exports | Garder les cinq tables intermédiaires et journaux individuels locaux, ignorés par Git | Le notebook contient les exemples demandés ; revue nécessaire avant partage, aucun dépôt distant |

@@ -1,6 +1,6 @@
 # HumanForYou — Projet CESI Intelligence artificielle et Machine Learning
 
-Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : audit terminé, avant nettoyage définitif. Aucun modèle n'est entraîné.** Les données originales sont conservées sans nettoyage.
+Le projet étudie les caractéristiques associées aux départs de salariés et comparera ultérieurement des modèles de classification. **Étape actuelle : nettoyage structurel terminé, sans imputation statistique. Aucun modèle n'est entraîné.** Les originaux sont intacts ; les versions harmonisées sont dans `data/intermediate/`.
 
 ## Démarrage sur ce PC Windows
 
@@ -77,7 +77,7 @@ HumanForYou/
 ├── .vscode/                Sélection par défaut de l'interpréteur
 ├── data/
 │   ├── raw/                Originaux et extraction exacte du ZIP
-│   ├── intermediate/       Réservé aux étapes suivantes
+│   ├── intermediate/       Cinq tables nettoyées, schéma et manifeste
 │   └── processed/          Réservé aux étapes suivantes
 ├── notebooks/              Notebook exécuté de collecte
 ├── src/                    Collecte, import, lecture et vérification
@@ -116,6 +116,20 @@ git commit -m "Decrire ici l'etape realisee"
 `status` liste les changements, `diff` montre leur contenu et `commit` enregistre localement une version des fichiers ajoutés. Examiner les changements avant chaque enregistrement et ne pas utiliser `git add -f` pour forcer l'ajout des données ignorées. Le dépôt contient un premier enregistrement de la collecte et de l'environnement.
 
 ## Suivi et pédagogie
+
+Le dernier notebook est `notebooks/02_Nettoyage_Donnees.ipynb`, avec le kernel **Python (HumanForYou)** :
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/02_Nettoyage_Donnees.ipynb
+```
+
+Le rapport comparatif est `docs/RAPPORT_NETTOYAGE.md`, les explications `docs/ETAPE_04_PEDAGOGIE.md`. Les cinq CSV nettoyés, `schema_nettoyage.json` et `manifest_nettoyage.json` sont dans `data/intermediate/`. Pour récupérer les types exacts, utiliser `load_intermediate(ROOT)` dans `src/clean_data.py` ; les CSV seuls ne portent pas les types pandas. Les valeurs manquantes sont conservées, pas imputées. Les données ne sont pas fusionnées et les profils répétés sont conservés.
+
+```powershell
+.\.venv\Scripts\python.exe src/verify_cleaning.py
+```
+
+Cette commande réexécute le notebook dans un noyau neuf, vérifie les exports et lance la suite de tests. Son résultat est `docs/verification_etape_04.json`. Les journaux détaillés sont dans `results/metrics/nettoyage/` et les deux graphiques avant/après dans `results/figures/nettoyage/`.
 
 L'audit complet est dans `notebooks/01_Audit_Donnees.ipynb`, exécuté avec le kernel **Python (HumanForYou)** :
 

@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-05T13:38:55.251542+00:00",
+  "status": "passed",
+  "notebook": "notebooks/02_Nettoyage_Donnees.ipynb",
+  "fresh_kernel": true,
+  "code_cells_executed": 7,
+  "pytest_exit_code": 0,
+  "pytest_output": "...............................                                          [100%]\n31 passed in 13.61s",
+  "raw_sha256_before": {
+    "employee_survey_data.csv": "977dd83c8c96d116d5e330015dd15f01e41659bf6f64ea4beb9e340bad303ccb",
+    "general_data.csv": "24cda1ad8364b860744bc87674bcd052fe3349a21aa2926a7232792f6688ea6e",
+    "in_out_time.zip": "0b43d8aa964b75a24794e51ef47dd6ba3eba443b11f1ae930471adb5287a76da",
+    "in_time.csv": "d14c8b33188a42aabb0355469df0a23b081a7043e7d4cec8b2d7d2157648c9d8",
+    "manager_survey_data.csv": "bcc7f475987560a3a2a756fc6460ee7e1f933467f74819267baf40bf44d5be38",
+    "out_time.csv": "7170702fa1583f93b476d975f3c22de0c87e79a928218eade14b984d0e134948"
+  },
+  "originals_unchanged": true,
+  "typed_roundtrip_passed": true,
+  "statistical_imputation": false,
+  "rows_deleted": 0,
+  "invalid_cells_marked_missing": 0,
+  "intermediate_files": [
+    {
+      "path": "data/intermediate/general_data.csv",
+      "size_bytes": 585311,
+      "sha256": "387f610431456f9f897969c3248c9af4882409cdfac6bd0b47c2ebe4f369b96e",
+      "rows": 4410,
+      "columns": 24
+    },
+    {
+      "path": "data/intermediate/manager_survey_data.csv",
+      "size_bytes": 43044,
+      "sha256": "8035d04132c5d6d3a6912e26db5d4da785d368c27dc959438c449ff93e4d13c8",
+      "rows": 4410,
+      "columns": 3
+    },
+    {
+      "path": "data/intermediate/employee_survey_data.csv",
+      "size_bytes": 51972,
+      "sha256": "cdc10d6b7f4c679ac75395a2041c31cbf7426c4ad487e504e50287d21932c49c",
+      "rows": 4410,
+      "columns": 4
+    },
+    {
+      "path": "data/intermediate/in_time.csv",
+      "size_bytes": 21194080,
+      "sha256": "e78d297e266272d198b76a3580d7baf18bc41cf19f00e833734149c9ac9b4915",
+      "rows": 4410,
+      "columns": 262
+    },
+    {
+      "path": "data/intermediate/out_time.csv",
+      "size_bytes": 21194080,
+      "sha256": "140054bb07a63215f9040573822a548ece8e16b4e7e2d097af1cd6ce95e44685",
+      "rows": 4410,
+      "columns": 262
+    }
+  ],
+  "figures_validated": [
+    "results/figures/nettoyage/manquants_avant_apres.png",
+    "results/figures/nettoyage/salaires_avant_apres.png"
+  ],
+  "duration_seconds": 65.67
+}

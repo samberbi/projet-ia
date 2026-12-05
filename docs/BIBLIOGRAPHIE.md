@@ -69,3 +69,14 @@ Consultation pendant la réalisation de l'audit ; horodatages d'exécution dans 
 | S012 | Projet Jupyter, [Executing notebooks — NBClient](https://nbclient.readthedocs.io/en/latest/client.html) | Exécution dans un noyau neuf, dossier de travail, délais et hooks de progression | Le contrôle exécute réellement les cellules ; la validation visuelle des figures reste complémentaire |
 
 Les licences de redistribution documentaire ne sont pas auditées ici ; les liens identifient les sources et aucun long extrait ni code de projet externe n'a été reproduit. Le référentiel ALTAI n'est toujours pas déclaré étudié au-delà des exigences déjà citées dans l'énoncé.
+
+## Étape 4 — sources officielles consultées le 5 décembre 2026
+
+| ID | Référence | Apport concret et effet sur les choix | Limites |
+|---|---|---|---|
+| S013 | pandas, [Nullable integer data type](https://pandas.pydata.org/docs/user_guide/integer_na.html) | Choix Int64 nullable pour garder des entiers et pd.NA sans faux zéro | Type de stockage distinct du sens ordinal ; exemples du projet rédigés localement |
+| S014 | pandas, [to_datetime](https://pandas.pydata.org/docs/reference/api/pandas.to_datetime.html) | Format explicite et contrôle des conversions renseignées devenant NaT | Une conversion ne fournit pas une date vraie de remplacement ; aucun fuseau ajouté |
+| S015 | scikit-learn, [Imputation of missing values](https://scikit-learn.org/stable/modules/impute.html) | Documentation des stratégies simple, KNN, itérative et indicateur | Méthodes comparées dans la pédagogie mais aucune appliquée ; adaptation aux variables ordinales à décider |
+| S011, reconsultée | scikit-learn, [Data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) | Différer l'ajustement des imputeurs aux données d'apprentissage dans le pipeline | Le jeu a déjà été audité globalement ; cette exposition reste déclarée |
+
+Ces références documentent les API et hypothèses, pas une preuve de performance ni une vérité sur les valeurs absentes. Le code de nettoyage est propre au projet ; aucune solution Kaggle n'est reprise et aucun composant supplémentaire n'est installé.

@@ -1,10 +1,10 @@
 # État du projet — HumanForYou
 
-Dernière mise à jour : après l'audit exécuté le 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_03.json`.
+Dernière mise à jour : après le nettoyage structurel du 5 décembre 2026 ; horodatage UTC exact dans `docs/verification_etape_04.json`.
 
 ## Position actuelle
 
-Le cadrage, la collecte et l'environnement, puis l'étape utilisateur 3 « Audit complet et qualité des données » sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Le nettoyage définitif n'est pas commencé ; aucun modèle n'a été entraîné. Attendre les instructions détaillées de l'utilisateur avant de poursuivre.
+Le cadrage, la collecte et l'environnement, l'audit et l'étape utilisateur 4 « Nettoyage structurel » sont réalisés. Le projet autonome se trouve dans `HumanForYou/`. Aucune imputation statistique, fusion de modélisation, séparation ni aucun entraînement n'ont été effectués. Attendre les instructions détaillées de l'utilisateur avant de poursuivre.
 
 ## Réalisé
 
@@ -64,13 +64,26 @@ L'archive contient `in_time.csv` et `out_time.csv` : chacun a 261 colonnes de da
 - 23 tests réussis ; intégrité des six sources confirmée ; 13 PNG valides et revus visuellement. Vérification complète : `docs/verification_etape_03.json` (durée observée 58,75 s, sans valeur énergétique implicite).
 - Aucun fichier traité dans `data/processed`, aucune partition d'entraînement/test, aucun modèle. L'audit global doit rester déclaré dans le futur protocole d'évaluation.
 
-## Décisions ouvertes après audit
+## Étape 4 — nettoyage structurel terminé
+
+- Notebook exécuté `notebooks/02_Nettoyage_Donnees.ipynb` : 7 cellules de code dans un noyau neuf, sans erreur.
+- Fonctions dans `src/clean_data.py`, contrôles dans `tests/test_cleaning.py`, exécution complète par `src/verify_cleaning.py`.
+- Rapport comparatif `docs/RAPPORT_NETTOYAGE.md` et explications détaillées `docs/ETAPE_04_PEDAGOGIE.md`, incluant les neuf familles de stratégies de traitement des manquants, sans les appliquer.
+- Cinq CSV dans `data/intermediate/` avec `schema_nettoyage.json` et `manifest_nettoyage.json`. Utiliser `load_intermediate(ROOT)` pour restaurer exactement les types ; aucun fichier dans `data/processed/`.
+- 33 noms harmonisés, dont la clé `employee_id` commune et l'alias `years_with_current_manager` ; les 522 labels de date restent ISO. Catégories et identifiants en string, comptages/scores en Int64 nullable, quantités continues en Float64 nullable, horaires en datetime64[ns] naïf.
+- Les cinq tables gardent chacune 4 410 salariés, le même nombre de colonnes, toutes les valeurs renseignées et les mêmes positions de manque. Pas de suppression, cellule invalide remplacée, espace de bord à corriger ou variante catégorielle attestée à fusionner.
+- Les NA existants sont normalisés en mémoire et écrits NA dans les CSV ; aucune moyenne, médiane ou autre valeur n'est utilisée pour les remplacer. Ne pas confondre les quartiles descriptifs de contrôle et un ajustement d'imputeur.
+- Les 1 470 noyaux de profils répétés, les constantes, les 24 ambiguïtés Over18 et les atypiques sont conservés. Les 342 salaires signalés IQR restent inchangés, comme les horodatages renseignés.
+- Journaux et contrôles complets : `results/metrics/nettoyage/`. Deux graphiques avant/après dans `results/figures/nettoyage/`, validés et examinés visuellement.
+- 31 tests réussis ; relecture des exports exactement identique en valeurs et types ; les six sources brutes inchangées. Preuve : `docs/verification_etape_04.json` (exécution observée 65,67 secondes sur ce PC).
+
+## Décisions encore ouvertes après nettoyage structurel
 
 Traitement final des répétitions ; construction des groupes ; règles de badgeage ; variables personnelles utilisées pour prédire ou auditer ; proportions des partitions ; validation ; métrique principale ; coûts métier des erreurs ; modèles et budgets d'optimisation. La date de soutenance et les éventuels formats imposés restent inconnus et ne bloquent pas le cadrage.
 
 ## Prochaine action
 
-S'arrêter après l'audit documenté. Attendre les instructions de nettoyage. Ne pas commencer imputation définitive, suppression, fusion finale de modélisation, séparation des données ou entraînement.
+S'arrêter après le nettoyage structurel documenté. Attendre les instructions de l'étape suivante, probablement le feature engineering des badgeages. Ne pas lancer imputation statistique, fusion finale de modélisation, séparation ou entraînement.
 
 ## Reprise par une nouvelle session
 

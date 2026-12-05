@@ -33,3 +33,7 @@ Toujours aucune expérimentation ML. Les tests utilisent des exemples artificiel
 ## Étape utilisateur 3 — audit terminé
 
 Aucun modèle entraîné, aucune partition sauvegardée et aucune optimisation. Les calculs illustratifs de risque de fuite (48 % de groupes partagés et 96 % de lignes test avec un membre en apprentissage pour des groupes de trois à 20 % de test sous affectation indépendante) sont des probabilités théoriques, pas des métriques ML. Les statistiques globales de qualité et les sorties d'audit ne constituent pas une expérimentation prédictive.
+
+## Étape utilisateur 4 — nettoyage structurel
+
+Aucun modèle ni imputeur statistique entraîné. Les types, noms et NA sont harmonisés de façon déterministe ; les quartiles IQR calculés servent uniquement au contrôle descriptif et ne remplissent aucune cellule. Le choix d'un imputeur futur et ses paramètres restent à valider sur les données de développement, avec apprentissage dans chaque pli et respect des groupes de profils.
